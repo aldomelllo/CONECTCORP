@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONECTCORP Agência | Identidade Visual e Criação de Sites Estratégicos</title>
+    <meta name="description" content="Posicione sua empresa com autoridade. Criação de Identidade Visual e Sites de alta conversão com entrega rápida e investimento inteligente.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+            color: #0F172A;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Paleta extraída da logo CONECTCORP Agência */
+        .text-navy-brand { color: #15324B; }
+        .bg-navy-brand { background-color: #15324B; }
+        .border-navy-brand { border-color: #15324B; }
+        
+        .text-teal-brand { color: #3A99A8; }
+        .bg-teal-brand { background-color: #3A99A8; }
+        .border-teal-brand { border-color: #3A99A8; }
+        
+        .bg-surface-clean { background-color: #F8FAFC; }
+        
+        .glass-header {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 40px -15px rgba(21, 50, 75, 0.08);
+        }
+        .card-shadow-featured {
+            box-shadow: 0 20px 50px -12px rgba(58, 153, 168, 0.18);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#3A99A8] selection:text-white overflow-x-hidden">
+
+    <!-- HEADER / NAVEGAÇÃO -->
+    <header class="fixed top-0 left-0 w-full z-50 glass-header border-b border-slate-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo Oficial Agência com Fallback SVG/HTML fiel -->
+            <a href="#" class="flex items-center select-none group">
+                <img src="CONECTCORP AGÊNCIA.png" alt="CONECTCORP Agência" class="h-10 sm:h-11 object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+                <span style="display:none;" class="flex-col items-start leading-none">
+                    <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight flex items-center">
+                        <span class="text-[#15324B]">C</span>
+                        <!-- Globo pontilhado estilizado -->
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 mx-0.5 text-[#15324B]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <circle cx="12" cy="4" r="1.1"/><circle cx="8.5" cy="5.5" r="1.2"/><circle cx="15.5" cy="5.5" r="1"/><circle cx="6" cy="8.5" r="1.3"/><circle cx="10" cy="8" r="1.4"/><circle cx="14" cy="8.5" r="1.1"/><circle cx="18" cy="8.5" r="0.9"/><circle cx="4.5" cy="12" r="1.4"/><circle cx="8.5" cy="12" r="1.5"/><circle cx="12.5" cy="12" r="1.3"/><circle cx="16.5" cy="12" r="1"/><circle cx="19.5" cy="12" r="0.8"/><circle cx="6" cy="15.5" r="1.3"/><circle cx="10" cy="16" r="1.4"/><circle cx="14" cy="15.5" r="1.1"/><circle cx="18" cy="15.5" r="0.9"/><circle cx="8.5" cy="18.5" r="1.2"/><circle cx="15.5" cy="18.5" r="1"/><circle cx="12" cy="20" r="1.1"/>
+                        </svg>
+                        <span class="text-[#15324B]">NECT</span><span class="text-[#3A99A8]">CORP</span>
+                    </span>
+                    <span class="flex items-center gap-1.5 mt-1">
+                        <span class="w-1 h-3.5 bg-[#3A99A8] inline-block rounded-xs"></span>
+                        <span class="text-xs font-medium tracking-wide text-[#3A99A8]">Agência</span>
+                    </span>
+                </span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#posicionamento" class="hover:text-[#15324B] transition-colors">Por que investir</a>
+                <a href="#pacotes" class="hover:text-[#3A99A8] transition-colors">Pacotes & Valores</a>
+                <a href="#processo" class="hover:text-[#15324B] transition-colors">Como funciona</a>
+                <a href="#faq" class="hover:text-[#15324B] transition-colors">Dúvidas</a>
+            </nav>
+
+            <div class="flex items-center gap-3 sm:gap-4">
+                <a href="../index.html" class="hidden lg:inline-block text-xs font-medium text-slate-400 hover:text-[#15324B] transition-colors">
+                    Portal Corporativo
+                </a>
+                <a href="#pacotes" class="bg-[#15324B] hover:bg-[#1e4668] text-white font-semibold text-xs tracking-wide uppercase px-5 py-3 rounded-lg transition-all shadow-sm">
+                    Ver Planos
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Abrir menu" class="md:hidden p-2 rounded-lg text-[#15324B] hover:bg-slate-100 transition-colors">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 text-sm font-medium text-slate-700">
+            <a href="#posicionamento" class="block py-1.5 hover:text-[#3A99A8]">Por que investir</a>
+            <a href="#pacotes" class="block py-1.5 hover:text-[#3A99A8]">Pacotes & Valores</a>
+            <a href="#processo" class="block py-1.5 hover:text-[#3A99A8]">Como funciona</a>
+            <a href="#faq" class="block py-1.5 hover:text-[#3A99A8]">Dúvidas</a>
+            <a href="../index.html" class="block py-1.5 text-slate-400 border-t border-slate-100 pt-2">Portal Corporativo</a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION (PERSUASÃO & CLAREZA) -->
+    <section class="pt-36 pb-20 lg:pt-44 lg:pb-28 bg-gradient-to-b from-slate-50/90 via-white to-white relative overflow-hidden">
+        <!-- Detalhe geométrico sutil -->
+        <div class="absolute top-20 right-0 w-[500px] h-[500px] bg-[#3A99A8]/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#15324B]/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10 space-y-8">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3A99A8]/10 border border-[#3A99A8]/20 text-xs font-semibold text-[#15324B] tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-[#3A99A8]"></span>
+                Design Estratégico & Presença Digital de Alta Conversão
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#15324B] tracking-tight leading-[1.12]">
+                Seu serviço pode ser excelente. Mas se a sua imagem parece amadora, <span class="text-[#3A99A8]">você perde vendas todos os dias.</span>
+            </h1>
+
+            <p class="text-base sm:text-xl text-slate-600 font-normal leading-relaxed max-w-3xl mx-auto">
+                Em menos de 3 segundos, o cliente decide se confia na sua empresa ou fecha a aba para procurar o concorrente. Estruturamos sua marca e seu site com estética executiva, foco em vendas e sem burocracia de agência tradicional.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                <a href="#pacotes" class="w-full sm:w-auto bg-[#15324B] hover:bg-[#1d4363] text-white font-semibold text-sm px-8 py-4 rounded-lg transition-all shadow-lg shadow-[#15324B]/15 flex items-center justify-center gap-2.5">
+                    Escolher minha solução <i class="fa-solid fa-arrow-down text-xs"></i>
+                </a>
+                <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20CONECTCORP%20Ag%C3%AAncia%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-white hover:bg-slate-50 text-[#15324B] border border-slate-300 font-semibold text-sm px-8 py-4 rounded-lg transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-[#3A99A8] text-base"></i> Falar com um estrategista
+                </a>
+            </div>
+
+            <!-- Barra de Garantias -->
+            <div class="pt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto text-xs font-medium text-slate-500">
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-check text-[#3A99A8]"></i> Escopo fechado e transparente
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-check text-[#3A99A8]"></i> Entrega ágil sem enrolação
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-check text-[#3A99A8]"></i> Sem mensalidades ocultas
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-check text-[#3A99A8]"></i> Foco 100% em autoridade
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. O CUSTO INVISÍVEL (QUEBRA DE OBJEÇÃO) -->
+    <section id="posicionamento" class="py-20 bg-surface-clean border-t border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-2xl mx-auto text-center mb-14 space-y-3">
+                <p class="text-xs font-bold tracking-widest text-[#3A99A8] uppercase">Percepção de Valor</p>
+                <h2 class="text-3xl sm:text-4xl font-bold text-[#15324B] tracking-tight">
+                    Por que empresas boas perdem espaço para concorrentes inferiores?
+                </h2>
+                <p class="text-sm sm:text-base text-slate-600">
+                    Porque o mercado não compra apenas o melhor produto — compra quem transmite mais segurança e profissionalismo.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 card-shadow space-y-4">
+                    <div class="w-11 h-11 rounded-lg bg-slate-100 text-[#15324B] flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-eye-slash"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#15324B]">Identidade Improvisada</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Logotipos genéricos, cores desalinhadas e perfis sem padrão fazem o cliente questionar a qualidade da sua entrega e pedir desconto antes mesmo de ouvir sua proposta.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 card-shadow space-y-4">
+                    <div class="w-11 h-11 rounded-lg bg-[#3A99A8]/10 text-[#3A99A8] flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#15324B]">Invisibilidade Digital</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Depender apenas de redes sociais ou links amadores limita seu crescimento. Um site próprio e rápido funciona como seu melhor vendedor 24 horas por dia.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 card-shadow space-y-4">
+                    <div class="w-11 h-11 rounded-lg bg-slate-100 text-[#15324B] flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-stopwatch"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-[#15324B]">Agências Lentas e Caras</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Você não precisa esperar 90 dias nem investir milhares de reais para ter uma apresentação impecável. Criamos formatos enxutos, diretos ao ponto e acessíveis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PACOTES E SOLUÇÕES FECHADAS -->
+    <section id="pacotes" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
+                <p class="text-xs font-bold tracking-widest text-[#3A99A8] uppercase">Soluções Sob Medida</p>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#15324B] tracking-tight">
+                    Escolha o formato ideal para o momento do seu negócio
+                </h2>
+                <p class="text-sm sm:text-base text-slate-600">
+                    Pacotes objetivos, com entregáveis claros e design assinado pela inteligência estratégica da CONECTCORP.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- PACOTE 1: ID. VISUAL -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 flex flex-col justify-between card-shadow hover:border-[#3A99A8]/50 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#3A99A8] bg-[#3A99A8]/10 px-3 py-1 rounded-full">
+                                Branding & Marca
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-[#15324B]">Id. Visual</h3>
+                        <p class="text-sm text-slate-500 mt-2 leading-relaxed">
+                            Para empresas e profissionais que precisam transmitir credibilidade imediata em todos os pontos de contato.
+                        </p>
+
+                        <div class="my-8 pb-8 border-b border-slate-100">
+                            <span class="text-xs text-slate-400 block uppercase tracking-wider font-medium">Investimento único</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-lg font-bold text-[#15324B]">R$</span>
+                                <span class="text-5xl font-extrabold text-[#15324B] tracking-tight">297</span>
+                            </div>
+                            <span class="text-xs text-slate-500 mt-1 block">Sem mensalidades • Arquivos editáveis e em alta</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Identidade Vertical e Horizontal</strong> (adaptação perfeita para qualquer formato)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Versões de Aplicação</strong> (principal, fundo claro, fundo escuro e monocromática)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Papelaria Básica</strong> (arte de cartão de visita e papel timbrado institucional)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Paleta de Cores & Tipografia</strong> definidas estrategicamente</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Entrega completa</strong> em PNG transparente, PDF e vetor</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Quero%20contratar%20o%20pacote%20*Id.%20Visual%20(R$%20297)*%20da%20CONECTCORP%20Ag%C3%AAncia." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-lg bg-slate-100 hover:bg-[#15324B] text-[#15324B] hover:text-white font-bold text-sm text-center transition-all flex items-center justify-center gap-2">
+                        Contratar Id. Visual <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- PACOTE 2: SITE PRO (DESTAQUE) -->
+                <div class="bg-white rounded-2xl border-2 border-[#3A99A8] p-8 sm:p-10 flex flex-col justify-between card-shadow-featured relative">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#3A99A8] text-white text-[11px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-sm whitespace-nowrap">
+                        Alta Conversão • Mais Escolhido
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#15324B] bg-slate-100 px-3 py-1 rounded-full">
+                                Presença Digital Rápida
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-[#15324B]">Site Pro</h3>
+                        <p class="text-sm text-slate-500 mt-2 leading-relaxed">
+                            Página única estratégica com domínio próprio, desenhada para apresentar sua oferta e gerar contatos diretos.
+                        </p>
+
+                        <div class="my-8 pb-8 border-b border-slate-100">
+                            <span class="text-xs text-slate-400 block uppercase tracking-wider font-medium">Investimento único</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-lg font-bold text-[#15324B]">R$</span>
+                                <span class="text-5xl font-extrabold text-[#15324B] tracking-tight">297</span>
+                            </div>
+                            <span class="text-xs text-slate-500 mt-1 block">Sem mensalidade de desenvolvimento • No ar em poucos dias</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Página Única de Alta Conversão</strong> (estrutura persuasiva focada em vendas)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Configuração de Domínio Próprio</strong> (seu endereço profissional .com.br ou .com)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Design 100% Responsivo</strong> (perfeito no celular, tablet e computador)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Botões Estratégicos de WhatsApp</strong> e links para redes sociais</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#3A99A8] mt-1"></i>
+                                <span><strong>Carregamento Ultra Rápido</strong> e estrutura otimizada para o Google</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Quero%20contratar%20o%20pacote%20*Site%20Pro%20(R$%20297)*%20da%20CONECTCORP%20Ag%C3%AAncia." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-lg bg-[#15324B] hover:bg-[#1e4668] text-white font-bold text-sm text-center transition-all shadow-md flex items-center justify-center gap-2">
+                        Contratar Site Pro <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- PACOTE 3: SITE PREMIUM -->
+                <div class="bg-slate-50/70 rounded-2xl border border-slate-200 p-8 sm:p-10 flex flex-col justify-between card-shadow hover:border-[#15324B]/40 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#15324B] bg-white border border-slate-200 px-3 py-1 rounded-full">
+                                Projeto Completo
+                            </span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-[#15324B]">Site Premium</h3>
+                        <p class="text-sm text-slate-500 mt-2 leading-relaxed">
+                            Para empresas que precisam de um ecossistema institucional completo, múltiplas páginas e recursos sob medida.
+                        </p>
+
+                        <div class="my-8 pb-8 border-b border-slate-200/80">
+                            <span class="text-xs text-slate-400 block uppercase tracking-wider font-medium">Projeto personalizado</span>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-3xl sm:text-4xl font-extrabold text-[#15324B] tracking-tight">Valor a consultar</span>
+                            </div>
+                            <span class="text-xs text-slate-500 mt-2 block">Orçamento sob escopo • Atendimento consultivo</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#15324B] mt-1"></i>
+                                <span><strong>Site Institucional Completo</strong> com múltiplas páginas e navegação avançada</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#15324B] mt-1"></i>
+                                <span><strong>Arquitetura Exclusiva</strong> alinhada ao posicionamento da sua marca</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#15324B] mt-1"></i>
+                                <span><strong>Páginas Específicas</strong> para serviços, portfólio, equipe e captação</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#15324B] mt-1"></i>
+                                <span><strong>Integrações Avançadas</strong> (formulários, CRM, pixel, analytics e SEO técnico)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-[#15324B] mt-1"></i>
+                                <span><strong>Suporte Estratégico Direto</strong> com o time da CONECTCORP</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20o%20*Site%20Premium%20(Completo)*." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-lg bg-white hover:bg-[#15324B] text-[#15324B] hover:text-white border border-[#15324B] font-bold text-sm text-center transition-all flex items-center justify-center gap-2">
+                        Solicitar Orçamento <i class="fa-brands fa-whatsapp text-sm"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Nota de Combo Inteligente -->
+            <div class="mt-12 bg-surface-clean border border-slate-200/80 rounded-xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-start sm:items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#3A99A8]/15 text-[#3A99A8] flex items-center justify-center text-xl shrink-0">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-[#15324B] text-base">Vai começar do zero ou reestruturar tudo agora?</h4>
+                        <p class="text-sm text-slate-600 mt-0.5">
+                            Você pode contratar a <strong>Id. Visual (R$ 297)</strong> + <strong>Site Pro (R$ 297)</strong> juntos e colocar sua empresa no ar com identidade profissional e site próprio por apenas <strong>R$ 594</strong>.
+                        </p>
+                    </div>
+                </div>
+                <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Tenho%20interesse%20no%20combo%20*Id.%20Visual%20+%20Site%20Pro*%20da%20CONECTCORP%20Ag%C3%AAncia." target="_blank" rel="noopener noreferrer" class="w-full md:w-auto text-center shrink-0 bg-[#3A99A8] hover:bg-[#2f8290] text-white font-semibold text-xs uppercase tracking-wider px-6 py-3.5 rounded-lg transition-all">
+                    Quero o pacote completo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COMO FUNCIONA (PROCESSO ÁGIL) -->
+    <section id="processo" class="py-20 bg-surface-clean border-t border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-2xl mx-auto text-center mb-16 space-y-3">
+                <p class="text-xs font-bold tracking-widest text-[#3A99A8] uppercase">Fluxo Direto</p>
+                <h2 class="text-3xl font-bold text-[#15324B] tracking-tight">Do pedido à entrega sem dor de cabeça</h2>
+                <p class="text-sm text-slate-600">Eliminamos reuniões intermináveis para focar no que gera resultado.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="relative space-y-3">
+                    <span class="text-4xl font-extrabold text-[#3A99A8]/25 font-heading">01</span>
+                    <h4 class="text-base font-bold text-[#15324B]">Escolha do Pacote</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Você seleciona a solução ideal e inicia o atendimento direto pelo nosso canal oficial.
+                    </p>
+                </div>
+
+                <div class="relative space-y-3">
+                    <span class="text-4xl font-extrabold text-[#3A99A8]/25 font-heading">02</span>
+                    <h4 class="text-base font-bold text-[#15324B]">Briefing Objetivo</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Você responde um questionário rápido sobre seu negócio, público e referências em menos de 10 minutos.
+                    </p>
+                </div>
+
+                <div class="relative space-y-3">
+                    <span class="text-4xl font-extrabold text-[#3A99A8]/25 font-heading">03</span>
+                    <h4 class="text-base font-bold text-[#15324B]">Criação Estratégica</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Nosso time desenvolve sua identidade ou estrutura seu site com foco em estética e conversão.
+                    </p>
+                </div>
+
+                <div class="relative space-y-3">
+                    <span class="text-4xl font-extrabold text-[#3A99A8]/25 font-heading">04</span>
+                    <h4 class="text-base font-bold text-[#15324B]">Aprovação e Publicação</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Revisamos os ajustes finos com você e entregamos os arquivos finais ou colocamos seu site no ar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FAQ (PERGUNTAS FREQUENTES) -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12 space-y-2">
+                <p class="text-xs font-bold tracking-widest text-[#3A99A8] uppercase">Transparência Total</p>
+                <h2 class="text-3xl font-bold text-[#15324B] tracking-tight">Perguntas Frequentes</h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-bold text-[#15324B] text-base">Existe alguma mensalidade cobrada pela CONECTCORP?</h4>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Não. Tanto na <strong>Id. Visual (R$ 297)</strong> quanto no <strong>Site Pro (R$ 297)</strong>, o pagamento pelo nosso serviço de criação é único. Você não fica preso a mensalidades de agência.
+                    </p>
+                </div>
+
+                <div class="border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-bold text-[#15324B] text-base">Como funciona o domínio próprio no Site Pro?</h4>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Nós realizamos toda a configuração técnica para conectar o seu domínio (ex: <em>suaempresa.com.br</em>) ao site. Caso você ainda não tenha registrado o domínio, orientamos o registro direto no seu CPF ou CNPJ (taxa anual padrão do Registro.br, em torno de R$ 40/ano) para que o endereço seja 100% seu.
+                    </p>
+                </div>
+
+                <div class="border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-bold text-[#15324B] text-base">Qual é o prazo médio de entrega?</h4>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Trabalhamos com agilidade. Após o envio das informações no briefing, a primeira apresentação da Identidade Visual ou do Site Pro ocorre em poucos dias úteis, sem filas intermináveis.
+                    </p>
+                </div>
+
+                <div class="border border-slate-200 rounded-xl p-6">
+                    <h4 class="font-bold text-[#15324B] text-base">Quando devo escolher o Site Premium em vez do Site Pro?</h4>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        O <strong>Site Pro</strong> é ideal para apresentar sua empresa, serviços principais e converter visitantes em uma página única direta. Já o <strong>Site Premium</strong> é indicado se você precisa de várias páginas separadas (Sobre, Portfólio detalhado, Múltiplos Serviços, Páginas de Captura), integrações específicas ou um projeto institucional de maior porte.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CTA FINAL -->
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto bg-[#15324B] rounded-2xl p-10 sm:p-16 text-center text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-72 h-72 bg-[#3A99A8]/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 max-w-2xl mx-auto space-y-6">
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+                    Pronto para elevar o padrão visual da sua empresa?
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base font-light leading-relaxed">
+                    Não deixe que uma imagem desatualizada limite o crescimento do seu negócio. Fale agora com nosso time e comece hoje mesmo.
+                </p>
+                <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://wa.me/5569999990000?text=Ol%C3%A1!%20Quero%20profissionalizar%20minha%20empresa%20com%20a%20CONECTCORP%20Ag%C3%AAncia." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-[#3A99A8] hover:bg-[#318491] text-white font-bold text-sm px-8 py-4 rounded-lg transition-all shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Iniciar atendimento agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. RODAPÉ -->
+    <footer class="bg-slate-50 border-t border-slate-200 pt-14 pb-8 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-200/80">
+            <div class="space-y-3">
+                <a href="#" class="inline-flex items-center select-none">
+                    <img src="CONECTCORP AGÊNCIA.png" alt="CONECTCORP Agência" class="h-9 object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+                    <span style="display:none;" class="flex-col items-start leading-none">
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight flex items-center">
+                            <span class="text-[#15324B]">C</span>
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 mx-0.5 text-[#15324B]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <circle cx="12" cy="4" r="1.1"/><circle cx="8.5" cy="5.5" r="1.2"/><circle cx="15.5" cy="5.5" r="1"/><circle cx="6" cy="8.5" r="1.3"/><circle cx="10" cy="8" r="1.4"/><circle cx="14" cy="8.5" r="1.1"/><circle cx="18" cy="8.5" r="0.9"/><circle cx="4.5" cy="12" r="1.4"/><circle cx="8.5" cy="12" r="1.5"/><circle cx="12.5" cy="12" r="1.3"/><circle cx="16.5" cy="12" r="1"/><circle cx="19.5" cy="12" r="0.8"/><circle cx="6" cy="15.5" r="1.3"/><circle cx="10" cy="16" r="1.4"/><circle cx="14" cy="15.5" r="1.1"/><circle cx="18" cy="15.5" r="0.9"/><circle cx="8.5" cy="18.5" r="1.2"/><circle cx="15.5" cy="18.5" r="1"/><circle cx="12" cy="20" r="1.1"/>
+                            </svg>
+                            <span class="text-[#15324B]">NECT</span><span class="text-[#3A99A8]">CORP</span>
+                        </span>
+                        <span class="flex items-center gap-1.5 mt-1">
+                            <span class="w-1 h-3 bg-[#3A99A8] inline-block rounded-xs"></span>
+                            <span class="text-[11px] font-medium tracking-wide text-[#3A99A8]">Agência</span>
+                        </span>
+                    </span>
+                </a>
+                <p class="max-w-sm text-slate-500 leading-relaxed">
+                    Divisão de branding, design estratégico e engenharia web da CONECTCORP Desenvolvimento de Negócios.
+                </p>
+            </div>
+
+            <div class="flex flex-wrap gap-6 font-medium text-slate-600">
+                <a href="#pacotes" class="hover:text-[#15324B] transition-colors">Id. Visual</a>
+                <a href="#pacotes" class="hover:text-[#15324B] transition-colors">Site Pro</a>
+                <a href="#pacotes" class="hover:text-[#15324B] transition-colors">Site Premium</a>
+                <a href="../index.html" class="hover:text-[#3A99A8] transition-colors">CONECTCORP Institucional</a>
+            </div>
+
+            <div class="space-y-1.5 text-slate-600">
+                <p class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-[#3A99A8]"></i> Porto Velho – Rondônia – Brasil
+                </p>
+                <p class="flex items-center gap-2">
+                    <i class="fa-regular fa-envelope text-[#3A99A8]"></i> contato@conectcorp.com.br
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-400">
+            <span>&copy; 2026 CONECTCORP Agência. Todos os direitos reservados.</span>
+            <span>Uma unidade CONECTCORP Desenvolvimento de Negócios</span>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle do menu mobile
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+                menu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        menu.classList.add('hidden');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
