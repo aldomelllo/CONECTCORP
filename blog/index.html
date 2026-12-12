@@ -1,0 +1,102 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | CONECTCORP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #020408;
+      color: #E2E8F0;
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1E293B;
+      padding-bottom: 20px;
+      margin-bottom: 48px;
+    }
+    .header a {
+      color: #10B981;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.4rem;
+      color: #FFFFFF;
+      margin: 0 0 8px 0;
+    }
+    .subtitle {
+      color: #94A3B8;
+      margin-bottom: 40px;
+    }
+    .post-card {
+      background: #0B1120;
+      border: 1px solid #1E293B;
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 24px;
+      transition: border-color 0.2s;
+    }
+    .post-card:hover {
+      border-color: #059669;
+    }
+    .post-date {
+      color: #10B981;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .post-card h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 8px 0 12px 0;
+      font-size: 1.4rem;
+    }
+    .post-card h2 a {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+    .post-card h2 a:hover {
+      color: #10B981;
+    }
+    .post-desc {
+      color: #94A3B8;
+      margin: 0;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <strong style="font-family:'Plus Jakarta Sans',sans-serif; color:#FFF; font-size:1.1rem;">CONECTCORP</strong>
+      <a href="/">← Voltar para o site principal</a>
+    </div>
+
+    <h1>Insights & Estratégia</h1>
+    <p class="subtitle">Artigos práticos sobre gestão, processos comerciais, marketing e tecnologia.</p>
+
+    {% for post in site.posts %}
+      <article class="post-card">
+        <span class="post-date">{{ post.date | date: "%d/%m/%Y" }}</span>
+        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        <p class="post-desc">{{ post.description }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</body>
+</html>
