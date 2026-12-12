@@ -1,10 +1,11 @@
 ---
-title: CONECTCORP: empresa de desenvolvimento de negócios e geração de receitas
+layout: post
+title: "CONECTCORP: empresa de desenvolvimento de negócios e geração de receitas"
 date: 2026-12-11
-description: Conheça a CONECTCORP, empresa de desenvolvimento de negócios com sede em Porto Velho (RO) e atuação nacional em consultoria empresarial, intermediação comercial, internacionalização e geração de receitas.
+description: "Conheça a CONECTCORP, empresa de desenvolvimento de negócios com sede em Porto Velho (RO) e atuação nacional."
 ---
 
-# CONECTCORP: desenvolvimento de negócios e geração de receitas
+# CONECTCORP: Desenvolvimento de Negócios e Geração de Receitas
 
 A **CONECTCORP** é uma empresa de desenvolvimento de negócios com sede em **Porto Velho, Rondônia**, e atuação em todo o Brasil. Desde 2019, trabalha na estruturação, expansão e fortalecimento de empresas, conectando estratégia, conhecimento e oportunidades comerciais.
 
