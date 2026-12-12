@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} | CONECTCORP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #020408;
+      color: #E2E8F0;
+      font-family: 'Inter', sans-serif;
+      line-height: 1.75;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .nav-top {
+      margin-bottom: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1E293B;
+      padding-bottom: 16px;
+    }
+    .nav-top a {
+      color: #10B981;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+    .nav-top a:hover { text-decoration: underline; }
+    h1, h2, h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: 12px; }
+    .meta {
+      color: #94A3B8;
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+      display: block;
+    }
+    .content h2 { margin-top: 36px; color: #10B981; }
+    .content p { margin-bottom: 20px; color: #CBD5E1; }
+    .content ul, .content ol { margin-bottom: 20px; padding-left: 24px; color: #CBD5E1; }
+    .content li { margin-bottom: 8px; }
+    .content blockquote {
+      border-left: 3px solid #059669;
+      margin: 24px 0;
+      padding: 8px 20px;
+      background: #0B1120;
+      color: #F8FAFC;
+    }
+    .cta-box {
+      margin-top: 56px;
+      padding: 28px;
+      background: #0B1120;
+      border: 1px solid #059669;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: #059669;
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .cta-btn:hover { background: #10B981; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav-top">
+      <a href="/blog/">← Todos os artigos</a>
+      <a href="/">CONECTCORP</a>
+    </nav>
+    <article>
+      <h1>{{ page.title }}</h1>
+      <span class="meta">Publicado em {{ page.date | date: "%d/%m/%Y" }}</span>
+      <div class="content">
+        {{ content }}
+      </div>
+    </article>
+    <div class="cta-box">
+      <h3 style="margin-top:0;">Quer estruturar o comercial e o marketing da sua empresa?</h3>
+      <p style="margin-bottom:16px; color:#94A3B8;">Conheça as soluções da CONECTCORP para acelerar vendas com previsibilidade.</p>
+      <a href="/" class="cta-btn">Conhecer a CONECTCORP</a>
+    </div>
+  </div>
+</body>
+</html>
