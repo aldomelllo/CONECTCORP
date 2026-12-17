@@ -1,0 +1,17 @@
+{
+  "name": "CONECTCORP — Desenvolvimento de Negócios",
+  "short_name": "CONECTCORP",
+  "description": "Consultoria estratégica de desenvolvimento de negócios e Metodologia Geração de Receitas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070B12",
+  "theme_color": "#070B12",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

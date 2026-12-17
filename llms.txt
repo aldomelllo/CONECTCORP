@@ -1,0 +1,44 @@
+# CONECTCORP — Desenvolvimento de Negócios
+
+> Consultoria estratégica de desenvolvimento de negócios fundada em 2017 por Aldo Melo, com sede em Porto Velho (RO) e atuação em todo o Brasil. Especialista na Metodologia Geração de Receitas (+ Receita, − Investimento), além de operar as divisões CONECTCORP Agência (presença digital) e CONECTCORP Softwares (sistemas proprietários e sob medida).
+
+## Sobre a Empresa
+- **Nome Oficial:** CONECTCORP — Desenvolvimento de Negócios
+- **Fundador:** Aldo Melo
+- **Atuação:** Desde 2017 | +120 projetos estruturados em empresas privadas, instituições, universidades e setor público
+- **Sede:** Rua do Ouro, 4484 — Flodoaldo Pontes Pinto, Porto Velho — RO, 76820-704, Brasil
+- **Abrangência:** Atendimento nacional (Brasil)
+- **Horário:** Segunda a Sexta (08h às 20h) | Sábado (08h às 12h)
+- **Contato:** contato@conectcorp.com.br | WhatsApp +55 (69) 98471-3784
+- **Agendamento Direto:** https://calendar.app.google/NRbT7Jq1g4trmvdr7
+
+## Metodologia Geração de Receitas (Consultoria)
+A CONECTCORP oferece uma metodologia estratégica voltada para gerar mais caixa e eficiência operacional (**+ Receita, − Investimento**), executada em **3 formatos** conforme a equipe e o momento da empresa:
+
+1. **Consultoria Executiva:** Ideal para empresas que já possuem equipe executora, mas precisam de direção clara. Imersão no negócio para identificar gargalos ocultos e oportunidades imediatas, entregando plano de ação prático e exclusivo com passo a passo para execução segura.
+2. **Implementação Guiada — Geração de Receitas:** Ideal para negócios que querem autonomia com segurança na execução. Acompanhamento próximo da rotina operacional enquanto a equipe aplica as estratégias, validando cada etapa, ajustando rotas e eliminando retrabalho.
+3. **Execução Híbrida — Geração de Receitas:** Ideal para operações que precisam de velocidade e braço técnico especializado. Matriz clara de responsabilidades: a equipe do cliente cuida das rotinas internas enquanto a CONECTCORP assume a linha de frente das entregas estratégicas e técnicas.
+4. **Projetos Personalizados (Orçamento Pontual):** Comunicação institucional, marketing político, gestão da comunicação para eventos e demandas estratégicas sob medida.
+
+## Divisão Digital: CONECTCORP Agência
+URL: https://conectcorp.com.br/agencia.html | Instagram: https://www.instagram.com/agenciaconectcorp/
+- **Site Pro:** Página única de alta conversão construída com agilidade (IA + curadoria estratégica CONECTCORP), design moderno e rápido no celular, integrado ao Google Meu Negócio, domínio próprio e rápida implantação (a partir de 24h), sem mensalidade de aluguel.
+- **Identidade Visual:** Logotipo oficial + variações para perfil e site, paleta de cores, tipografia estratégica, cartão digital, assinatura de e-mail, timbrado e arquivos vetoriais.
+- **E-mail Profissional:** Endereços corporativos (@suaempresa.com.br) com configuração técnica completa (DNS, SPF, DKIM, DMARC).
+- **Combo +Autoridade:** Site Pro + Domínio Próprio + Identidade Visual + E-mail Profissional.
+- **Site Premium (Personalizável):** Site complexo com múltiplas páginas (5+ páginas, escopo escalável), ferramentas interativas (calculadoras, orçamentos, catálogos), SEO avançado, domínio próprio e e-mail profissional.
+
+## Divisão de Tecnologia: CONECTCORP Softwares
+URL: https://conectcorp.com.br/softwares.html
+- **SYS.HUB:** Plataforma SaaS & CRM para automação de processos internos, funil de prospecção e controle comercial multicanais.
+- **Atlas Gov:** Inteligência analítica e BI voltados para governança e gestão pública eficiente.
+- **Atlas Business:** Ambiente de inteligência competitiva para mapeamento de nichos e análise de mercado.
+- **Desenvolvimento Sob Medida:** Sistemas internos, dashboards executivos e automações com IA.
+
+## Links Principais
+- [Página Principal — Consultoria](https://conectcorp.com.br/)
+- [CONECTCORP Agência — Sites & Identidade Visual](https://conectcorp.com.br/agencia.html)
+- [CONECTCORP Softwares — Sistemas](https://conectcorp.com.br/softwares.html)
+- [Blog & Insights](https://conectcorp.com.br/blog/)
+- [Hub de Links Oficiais](https://conectcorp.com.br/links.html)
+- [Política de Privacidade & LGPD](https://conectcorp.com.br/privacidade.html)

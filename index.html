@@ -1,888 +1,910 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CONECTCORP | Desenvolvimento de Negócios & Softwares Personalizados</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #020408; /* Deep Midnight Navy oficial CONECTCORP */
-            color: #F8FAFC;
-        }
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-        .bg-brand-dark {
-            background-color: #040811;
-        }
-        .premium-blur {
-            backdrop-filter: blur(12px);
-            background-color: rgba(2, 4, 8, 0.85);
-        }
-        .glow-emerald {
-            box-shadow: 0 0 50px -10px rgba(16, 185, 129, 0.14);
-        }
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 0.15; transform: scale(1); }
-            50% { opacity: 0.3; transform: scale(1.05); }
-        }
-        .animate-pulse-slow {
-            animation: pulse-slow 8s infinite ease-in-out;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONECTCORP | Desenvolvimento de Negócios e Metodologia Geração de Receitas</title>
+  <meta name="description" content="Consultoria estratégica de desenvolvimento de negócios liderada por Aldo Melo. Metodologia Geração de Receitas (+ Receita, - Investimento) em 3 formatos de execução, além de projetos personalizados em todo o Brasil.">
+  <meta name="keywords" content="CONECTCORP, desenvolvimento de negócios, consultoria empresarial, metodologia geração de receitas, consultoria executiva, implementação guiada, execução híbrida, Aldo Melo, Porto Velho, Rondônia, estratégia comercial">
+  <meta name="author" content="Aldo Melo — CONECTCORP">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://conectcorp.com.br/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#070B12">
 
-        /* Animação do Slide Infinito de Logos */
-        @keyframes marquee {
-            0% { transform: translateX(0%); }
-            100% { transform: translateX(-100%); }
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="CONECTCORP">
+  <meta property="og:url" content="https://conectcorp.com.br/">
+  <meta property="og:title" content="CONECTCORP | Desenvolvimento de Negócios & Metodologia Geração de Receitas">
+  <meta property="og:description" content="Entramos na sua empresa para destravar caixa, corrigir gargalos e gerar receita com inteligência estratégica: mais receita, menos investimento.">
+  <meta property="og:image" content="https://conectcorp.com.br/assets/img/og-conectcorp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CONECTCORP | Desenvolvimento de Negócios & Geração de Receitas">
+  <meta name="twitter:description" content="Consultoria estratégica em 3 formatos de execução sob a Metodologia Geração de Receitas. Desde 2017.">
+  <meta name="twitter:image" content="https://conectcorp.com.br/assets/img/og-conectcorp.png">
+
+  <!-- Google Fonts: Manrope + Inter + JetBrains Mono (100% Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Design System -->
+  <link rel="stylesheet" href="assets/css/design-system.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1474288754554282');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1474288754554282&ev=PageView&noscript=1"
+  alt=""></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Structured Data (SEO + LLMs / GEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService", "LocalBusiness"],
+        "@id": "https://conectcorp.com.br/#organization",
+        "name": "CONECTCORP - Desenvolvimento de Negócios",
+        "alternateName": "CONECTCORP",
+        "url": "https://conectcorp.com.br/",
+        "logo": "https://conectcorp.com.br/assets/img/logo-conectcorp-dark.png",
+        "image": "https://conectcorp.com.br/assets/img/og-conectcorp.png",
+        "description": "Consultoria especializada em desenvolvimento de negócios e na Metodologia Geração de Receitas (+ Receita, - Investimento), com atuação nacional desde 2017.",
+        "foundingDate": "2017",
+        "telephone": "+55-69-98471-3784",
+        "email": "contato@conectcorp.com.br",
+        "priceRange": "$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua do Ouro, 4484 - Flodoaldo Pontes Pinto",
+          "addressLocality": "Porto Velho",
+          "addressRegion": "RO",
+          "postalCode": "76820-704",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -8.7434905,
+          "longitude": -63.8766096
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "12:00"
+          }
+        ],
+        "areaServed": {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        "founder": {
+          "@id": "https://conectcorp.com.br/#founder"
+        },
+        "sameAs": [
+          "https://www.instagram.com/aldomelllo/",
+          "https://www.instagram.com/agenciaconectcorp/",
+          "https://www.linkedin.com/in/aldomelo/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Metodologia Geração de Receitas — Formatos de Consultoria",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Consultoria Executiva",
+                "description": "Imersão no negócio para identificar gargalos ocultos e oportunidades imediatas, com entrega de plano de ação prático e exclusivo para a equipe interna executar."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Implementação Guiada — Geração de Receitas",
+                "description": "Acompanhamento próximo da rotina operacional enquanto sua equipe coloca as estratégias em prática, validando cada etapa e eliminando retrabalho."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Execução Híbrida — Geração de Receitas",
+                "description": "Atuação conjunta com matriz clara de responsabilidades: seu time cuida das rotinas internas e a CONECTCORP assume a linha de frente estratégica e técnica."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Projetos Personalizados (Orçamento Pontual)",
+                "description": "Comunicação institucional, marketing político, gestão da comunicação para eventos e demandas estratégicas sob medida."
+              }
+            }
+          ]
         }
-        .animate-marquee {
-            animation: marquee 28s linear infinite;
-        }
-        .marquee-wrapper:hover .animate-marquee {
-            animation-play-state: paused;
-        }
-    </style>
+      },
+      {
+        "@type": "Person",
+        "@id": "https://conectcorp.com.br/#founder",
+        "name": "Aldo Melo",
+        "jobTitle": "Fundador & Estrategista de Negócios",
+        "worksFor": {
+          "@id": "https://conectcorp.com.br/#organization"
+        },
+        "image": "https://conectcorp.com.br/assets/img/aldo-melo.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/aldomelo/",
+          "https://www.instagram.com/aldomelllo/"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre a CONECTCORP e uma agência de marketing comum?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não vendemos pacotes genéricos de posts ou métricas de vaidade. A CONECTCORP atua como consultoria estratégica de desenvolvimento de negócios: analisamos processo comercial, posicionamento, oferta e canais para destravar caixa real através da Metodologia Geração de Receitas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que significa a proposta + Receita e - Investimento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antes de sugerir que você invista mais verba em anúncios ou estrutura, mapeamos onde sua empresa já está perdendo dinheiro hoje — leads mal atendidos, oferta mal posicionada, base inativa, processos comerciais desalinhados e oportunidades imediatas de faturamento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como escolher entre Consultoria Executiva, Implementação Guiada e Execução Híbrida?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O método é o mesmo (Geração de Receitas); o que muda é o grau de envolvimento conforme sua equipe e orçamento. Na Consultoria Executiva entregamos o diagnóstico e o plano de ação; na Implementação Guiada acompanhamos seu time na execução; na Execução Híbrida assumimos a linha de frente técnica e estratégica junto com sua operação."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A CONECTCORP atende apenas Porto Velho ou todo o Brasil?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nossa sede fica em Porto Velho (RO), mas atendemos empresas, instituições e projetos em todo o Brasil desde 2017, com atendimento executivo remoto e imersões presenciais sob demanda."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="overflow-x-hidden antialiased selection:bg-emerald-800 selection:text-white">
+<body data-brand-unit="CONECTCORP">
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Efeitos de Fundo Ambientes (Estilo Consultoria Tech) -->
-    <div class="absolute top-0 left-1/4 w-96 h-96 bg-emerald-900/10 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
-    <div class="absolute top-1/3 right-1/4 w-[500px] h-[500px] bg-slate-900/40 rounded-full blur-3xl pointer-events-none animate-pulse-slow" style="animation-delay: 2s;"></div>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="CONECTCORP — Página Inicial">
+        <img src="assets/img/logo-conectcorp-light.png" alt="CONECTCORP — Desenvolvimento de Negócios" width="180" height="45">
+      </a>
 
-    <!-- HEADER / NAVIGATION -->
-    <header class="fixed top-0 left-0 w-full z-50 premium-blur border-b border-white/5 transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
-            
-            <!-- LOGO OFICIAL -->
-            <a href="#" class="flex items-center group select-none">
-                <img src="CONECTCORP branco.png" alt="CONECTCORP" class="h-9 sm:h-11 object-contain">
+      <nav class="nav-desktop" aria-label="Navegação Principal">
+        <a href="#metodo" class="nav-link">Metodologia</a>
+        <a href="#formatos" class="nav-link">Formatos</a>
+        <a href="#clientes" class="nav-link">Clientes</a>
+        <a href="#sobre" class="nav-link">Aldo Melo</a>
+        <a href="softwares.html" class="nav-link">Softwares</a>
+        <a href="blog/" class="nav-link">Insights</a>
+        <a href="agencia.html" class="nav-arm-pill">
+          <span class="nav-arm-dot" aria-hidden="true"></span>
+          Agência Digital
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contato" class="btn btn-light btn-sm hide-mobile">Solicitar Diagnóstico</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-label="Menu Mobile">
+    <nav class="mobile-nav-list">
+      <a href="#metodo">Metodologia <span>→</span></a>
+      <a href="#formatos">Formatos de Consultoria <span>→</span></a>
+      <a href="#personalizados">Projetos Personalizados <span>→</span></a>
+      <a href="#clientes">Clientes & Instituições <span>→</span></a>
+      <a href="#sobre">Aldo Melo <span>→</span></a>
+      <a href="agencia.html">CONECTCORP Agência <span class="text-teal">→</span></a>
+      <a href="softwares.html">Softwares & Sistemas <span>→</span></a>
+      <a href="blog/">Insights & Artigos <span>→</span></a>
+    </nav>
+    <a href="#contato" class="btn btn-primary btn-full">Solicitar Diagnóstico Estratégico</a>
+  </div>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero section-dark">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div data-reveal>
+          <span class="eyebrow">Desenvolvimento de Negócios • Desde 2017</span>
+          <h1 class="display-xl mt-6">
+            Sua empresa não precisa de mais barulho. Precisa de direção para gerar receita.
+          </h1>
+          <p class="lead mt-6" style="max-width: 580px;">
+            Enquanto o mercado vende pacotes genéricos de posts e fórmulas rasas, nós entramos na estrutura da sua empresa com a <strong class="text-white">Metodologia Geração de Receitas</strong> — corrigindo gargalos comerciais e destravando faturamento real com mais receita e menos investimento.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary btn-lg">
+              Solicitar Diagnóstico Estratégico
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            
-            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
-                <a href="#sobre" class="hover:text-white transition-colors">Sobre</a>
-                <a href="#atuacao" class="hover:text-emerald-400 transition-colors">Atuação</a>
-                <a href="criacao-de-sites.html" class="text-emerald-400 hover:text-white transition-colors flex items-center gap-1.5">
-                    <i class="fa-solid fa-code text-[11px]"></i> Criação de Sites</a>
-                <a href="/Blog" class="hover:text-white transition-colors">Clientes</a>
-                <a href="#portfolio" class="hover:text-white transition-colors">Cases</a>
-                <a a href="agencia.html" target="_blank" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-pulse"></span> Agência</a>
-            </nav>
+            <a href="#formatos" class="btn btn-outline-dark btn-lg">
+              Ver os 3 Formatos
+            </a>
+          </div>
 
-            <div class="hidden sm:flex items-center gap-5">
-                <a href="#contato" class="text-sm font-medium text-slate-400 hover:text-white transition-colors">Contato</a>
-                <a href="https://wa.me/5569984713784" target="_blank" class="bg-white hover:bg-slate-200 text-black font-semibold text-xs tracking-wider uppercase px-5 h-11 flex items-center justify-center rounded shadow-lg transition-all duration-300">
-                    Falar com especialista
-                </a>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value text-white">Desde <span data-count="2017">2017</span></div>
+              <div class="metric-label">Atuação contínua em estratégia e negócios</div>
             </div>
-            
-            <!-- Mobile Menu Toggle -->
-            <button class="lg:hidden text-white hover:text-emerald-400 focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
-                <i class="fa-solid fa-bars text-xl"></i>
-            </button>
+            <div>
+              <div class="metric-value text-gr"><span data-count="120" data-suffix="+">120+</span></div>
+              <div class="metric-label">Projetos estruturados em empresas e instituições</div>
+            </div>
+            <div>
+              <div class="metric-value text-white">Brasil</div>
+              <div class="metric-label">Sede em Porto Velho (RO) com atuação nacional</div>
+            </div>
+          </div>
         </div>
-        
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-brand-dark border-b border-white/10 px-6 py-6 space-y-4">
-            <a href="#sobre" class="block text-slate-300 hover:text-white py-1">Sobre</a>
-            <a href="#atuacao" class="block text-slate-300 hover:text-emerald-400 py-1">Atuação</a>
-            <a href="criacao-de-sites.html" class="block text-emerald-400 font-semibold py-1">Criação de Sites Profissionais</a>
-            <a href="#clientes" class="block text-slate-300 hover:text-white py-1">Clientes</a>
-            <a href="#portfolio" class="block text-slate-300 hover:text-white py-1">Cases</a>
-            <a a href="agencia.html" target="_blank" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-pulse"></span> Agência</a>
-            <div class="pt-4 border-t border-white/5">
-                <a href="https://wa.me/5569984713784" target="_blank" class="w-full bg-emerald-600 text-white text-center py-3 rounded text-sm font-medium block">Falar com especialista</a>
+
+        <!-- METHODOLOGY ARCHITECTURAL PANEL -->
+        <div data-reveal data-reveal-delay="2">
+          <div class="method-panel">
+            <div class="method-logo-bar">
+              <img src="assets/img/logo-geracao-receitas-light.png" alt="Metodologia Geração de Receitas — CONECTCORP" width="220" height="55">
+              <span class="step-num">MÉTODO PROPRIETÁRIO</span>
             </div>
+
+            <div class="method-equation">
+              <div class="method-eq-item">
+                <strong style="color: #34D399;">+ Receita</strong>
+                <span>Novas fontes e conversão</span>
+              </div>
+              <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-muted-dark);">/</div>
+              <div class="method-eq-item">
+                <strong>− Investimento</strong>
+                <span>Eficiência antes de verba</span>
+              </div>
+            </div>
+
+            <div class="method-steps">
+              <div class="method-step">
+                <span class="step-num">01</span>
+                <div>
+                  <h2 style="font-size: 0.96rem; color: #FFFFFF;">Raio-X dos Gargalos Ocultos</h2>
+                  <p style="font-size: 0.83rem; color: var(--ink-soft-dark); margin-top: 4px;">
+                    Mapeamos onde sua operação perde dinheiro hoje — no comercial, no posicionamento e na retenção.
+                  </p>
+                </div>
+              </div>
+              <div class="method-step">
+                <span class="step-num">02</span>
+                <div>
+                  <h2 style="font-size: 0.96rem; color: #FFFFFF;">Arquitetura de Geração de Caixa</h2>
+                  <p style="font-size: 0.83rem; color: var(--ink-soft-dark); margin-top: 4px;">
+                    Estruturamos frentes práticas para ampliar receita usando o que sua empresa já tem em mãos.
+                  </p>
+                </div>
+              </div>
+              <div class="method-step">
+                <span class="step-num">03</span>
+                <div>
+                  <h2 style="font-size: 0.96rem; color: #FFFFFF;">Execução no Formato Ideal</h2>
+                  <p style="font-size: 0.83rem; color: var(--ink-soft-dark); margin-top: 4px;">
+                    Um único método, aplicado em 3 formatos de profundidade conforme seu time e momento de caixa.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-    </header>
-
-    <!-- 1. HERO SECTION -->
-    <section class="relative min-h-screen pt-36 pb-20 flex items-center overflow-hidden">
-        <div class="absolute inset-0 opacity-[0.02] mix-blend-overlay bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:30px_30px]"></div>
-        
-        <div class="max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-            <div class="lg:col-span-7 space-y-8">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/80 border border-white/10 text-xs font-medium text-slate-300 uppercase tracking-widest">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Inteligência Estratégica & Geração de Receitas
-                </div>
-                
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
-                    Conectamos negócios, oportunidades e <span class="bg-gradient-to-r from-emerald-400 to-emerald-200 bg-clip-text text-transparent">crescimento</span>.
-                </h1>
-                
-                <p class="text-base sm:text-lg text-slate-400 font-light leading-relaxed max-w-xl">
-                    A CONECTCORP atua no desenvolvimento estratégico de empresas, criação de sites e softwares personalizados, internacionalização, marketing e estruturação de soluções empresariais para organizações que desejam crescer de forma inteligente.
-                </p>
-                
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
-                    <a href="https://wa.me/5569984713784" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold tracking-wide text-sm px-8 py-4 rounded transition-all duration-300 text-center shadow-lg shadow-emerald-950/40 flex items-center justify-center gap-3">
-                        Falar com um especialista <i class="fa-solid fa-arrow-right text-xs"></i>
-                    </a>
-                    <a href="#atuacao" class="border border-white/10 hover:border-white/30 hover:bg-white/5 text-white font-medium text-sm px-8 py-4 rounded transition-all duration-300 text-center">
-                        Conhecer soluções
-                    </a>
-                </div>
-
-                <!-- Métricas de Impacto -->
-                <div class="grid grid-cols-3 gap-6 pt-12 border-t border-white/5 max-w-xl">
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold font-heading text-white">120+</p>
-                        <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Projetos Estruturados</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold font-heading text-emerald-400">R$ 2.5B+</p>
-                        <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Valor Gerado</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold font-heading text-slate-300">14+</p>
-                        <p class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Estados Atendidos</p>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- HUB ESTRATÉGICO CONECTCORP -->
-            <div class="lg:col-span-5 relative">
-                <div class="rounded-xl bg-brand-dark/90 border border-white/10 p-6 glow-emerald space-y-5 relative overflow-hidden">
-                    <div class="absolute -top-20 -right-20 w-44 h-44 bg-emerald-500/10 rounded-full blur-2xl pointer-events-none"></div>
-                    
-                    <!-- Cabeçalho do Painel -->
-                    <div class="flex items-center justify-between border-b border-white/5 pb-4">
-                        <div class="flex items-center gap-2.5">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-                            <span class="text-[11px] font-mono uppercase tracking-widest text-slate-300">Ecossistema CONECTCORP</span>
-                        </div>
-                        <span class="px-2 py-0.5 rounded bg-emerald-950/70 border border-emerald-500/20 text-[10px] font-mono text-emerald-400">
-                            BRASIL & GLOBAL
-                        </span>
-                    </div>
-
-                    <!-- Pilar 1 -->
-                    <a href="criacao-de-sites.html" class="block p-4 rounded-lg bg-slate-900/80 border border-emerald-500/25 hover:border-emerald-400 hover:bg-slate-900 transition-all group">
-                        <div class="flex items-start justify-between gap-3">
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded bg-emerald-950 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
-                                    <i class="fa-solid fa-laptop-code text-xs"></i>
-                                </div>
-                                <div>
-                                    <div class="flex items-center gap-2">
-                                        <h3 class="text-xs font-bold text-white font-heading group-hover:text-emerald-400 transition-colors">Sites de Alta Conversão & Software</h3>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 font-light mt-1 leading-relaxed">
-                                        Presença digital profissional e sistemas sob medida operando 24h para gerar autoridade e vendas.
-                                    </p>
-                                </div>
-                            </div>
-                            <span class="text-[10px] font-mono text-emerald-400 shrink-0 flex items-center gap-1">
-                                Ver <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
-                            </span>
-                        </div>
-                    </a>
-
-                    <!-- Pilar 2 -->
-                    <a href="#portfolio" class="block p-4 rounded-lg bg-slate-900/50 border border-white/5 hover:border-white/20 transition-all group">
-                        <div class="flex items-start justify-between gap-3">
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded bg-slate-950 border border-white/10 flex items-center justify-center text-slate-300 shrink-0 mt-0.5">
-                                    <i class="fa-solid fa-chart-network text-xs"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-xs font-bold text-white font-heading group-hover:text-emerald-400 transition-colors">Inteligência de Mercado & BI</h3>
-                                    <p class="text-[11px] text-slate-400 font-light mt-1 leading-relaxed">
-                                        Dashboards analíticos, monitoramento competitivo e leitura de dados para decisões estratégicas.
-                                    </p>
-                                </div>
-                            </div>
-                            <span class="text-[10px] font-mono text-slate-500 shrink-0">DADOS</span>
-                        </div>
-                    </a>
-
-                    <!-- Pilar 3 -->
-                    <a href="#atuacao" class="block p-4 rounded-lg bg-slate-900/50 border border-white/5 hover:border-white/20 transition-all group">
-                        <div class="flex items-start justify-between gap-3">
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded bg-slate-950 border border-white/10 flex items-center justify-center text-slate-300 shrink-0 mt-0.5">
-                                    <i class="fa-solid fa-globe text-xs"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-xs font-bold text-white font-heading group-hover:text-emerald-400 transition-colors">Expansão, Captação & Novos Mercados</h3>
-                                    <p class="text-[11px] text-slate-400 font-light mt-1 leading-relaxed">
-                                        Modelagem comercial, internacionalização, editais de inovação e articulação institucional.
-                                    </p>
-                                </div>
-                            </div>
-                            <span class="text-[10px] font-mono text-slate-500 shrink-0">ESCALA</span>
-                        </div>
-                    </a>
-
-                    <!-- Rodapé do Painel -->
-                    <div class="pt-3 border-t border-white/5 flex items-center justify-between text-[10px] font-mono text-slate-400">
-                        <span class="flex items-center gap-1.5">
-                            <i class="fa-solid fa-location-dot text-emerald-400"></i> Base Amazônia (RO) → Conexão Nacional
-                        </span>
-                        <span class="text-emerald-400">100% SOB MEDIDA</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- 2. SOBRE A CONECTCORP -->
-    <section id="sobre" class="py-24 bg-brand-dark/40 border-t border-b border-white/5 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-                
-                <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-32">
-                    <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase flex items-center gap-2">
-                        <span class="w-8 h-[1px] bg-emerald-500 inline-block"></span> Ecossistema institucional
-                    </p>
-                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
-                        Transformando negócios por meio de inteligência mercadológica e governança.
-                    </h2>
-                    <p class="text-slate-400 font-light text-sm leading-relaxed">
-                        A CONECTCORP é uma empresa especializada em desenvolvimento empresarial, inteligência estratégica e conexão de oportunidades. Atuamos auxiliando empresas, instituições e projetos a estruturarem crescimento, inovação e posicionamento de mercado.
-                    </p>
-                    <p class="text-slate-400 font-light text-sm leading-relaxed">
-                        Com atuação nacional e visão internacional, conectamos negócios a novas possibilidades por meio de estratégias comerciais, marketing, projetos, tecnologia, internacionalização e relacionamento institucional.
-                    </p>
-                </div>
-                
-                <div class="lg:col-span-7 space-y-12">
-                    <!-- MVV Cards -->
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                        <div class="p-6 rounded bg-brand-dark border border-white/5 hover:border-emerald-500/20 transition-all">
-                            <div class="w-10 h-10 flex items-center justify-center text-emerald-400 bg-emerald-950/40 rounded mb-4">
-                                <i class="fa-solid fa-bullseye text-sm"></i>
-                            </div>
-                            <h4 class="font-bold text-white text-sm mb-2">Missão</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Estruturar soluções e conexões estratégicas de alto impacto que impulsionem o crescimento corporativo.</p>
-                        </div>
-                        <div class="p-6 rounded bg-brand-dark border border-white/5 hover:border-emerald-500/20 transition-all">
-                            <div class="w-10 h-10 flex items-center justify-center text-white bg-slate-900 rounded mb-4">
-                                <i class="fa-solid fa-eye text-sm"></i>
-                            </div>
-                            <h4 class="font-bold text-white text-sm mb-2">Visão</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Ser o principal hub de intermediação corporativa do país, integrando a inovação regional ao mercado global.</p>
-                        </div>
-                        <div class="p-6 rounded bg-brand-dark border border-white/5 hover:border-emerald-500/20 transition-all">
-                            <div class="w-10 h-10 flex items-center justify-center text-slate-300 bg-slate-900 rounded mb-4">
-                                <i class="fa-solid fa-shield-halved text-sm"></i>
-                            </div>
-                            <h4 class="font-bold text-white text-sm mb-2">Valores</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Excelência técnica, integridade analítica, visão de futuro e compromisso claro com os resultados obtidos.</p>
-                        </div>
-                    </div>
-
-                    <!-- Timeline da Empresa -->
-                    <div class="space-y-6 pt-6">
-                        <h3 class="text-xl font-bold text-white font-heading tracking-tight">Nossa Evolução</h3>
-                        <div class="border-l border-white/10 ml-4 space-y-8 relative">
-                            <div class="relative pl-8">
-                                <div class="absolute -left-[4.5px] top-1.5 w-2 h-2 rounded-full bg-slate-600"></div>
-                                <span class="text-[10px] font-mono text-slate-400 font-bold uppercase tracking-wider">Fase de Consolidação</span>
-                                <h4 class="text-white font-semibold text-sm mt-0.5">Fundação e Atuação Regional</h4>
-                                <p class="text-xs text-slate-400 mt-1 font-light leading-relaxed">Desenvolvimento das primeiras metodologias de inteligência competitiva e estruturação de parcerias locais de alta relevância.</p>
-                            </div>
-                            <div class="relative pl-8">
-                                <div class="absolute -left-[4.5px] top-1.5 w-2 h-2 rounded-full bg-emerald-500"></div>
-                                <span class="text-[10px] font-mono text-emerald-400 font-bold uppercase tracking-wider">Escala Nacional</span>
-                                <h4 class="text-white font-semibold text-sm mt-0.5">Expansão de Verticais de Mercado</h4>
-                                <p class="text-xs text-slate-400 mt-1 font-light leading-relaxed">Implantação de soluções focadas em internacionalização de marcas, assessoramento institucional estratégico e arquitetura de software SaaS corporativos.</p>
-                            </div>
-                            <div class="relative pl-8">
-                                <div class="absolute -left-[4.5px] top-1.5 w-2 h-2 rounded-full bg-white"></div>
-                                <span class="text-[10px] font-mono text-white font-bold uppercase tracking-wider">Posicionamento Atual</span>
-                                <h4 class="text-white font-semibold text-sm mt-0.5">Liderança em Projetos Multidisciplinares</h4>
-                                <p class="text-xs text-slate-400 mt-1 font-light leading-relaxed">Consolidação como principal parceira estratégica para fusões, captação fina de recursos e transformação tecnológica industrial.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. ÁREAS DE ATUAÇÃO / SERVIÇOS -->
-    <section id="atuacao" class="py-24 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
-                <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase">Soluções Corporativas</p>
-                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Nossas Áreas de Atuação</h2>
-                <p class="text-slate-400 text-sm font-light">Um portfólio completo estruturado sob os pilares de viabilidade, escalabilidade e segurança jurídica.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Card 1 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-white border border-white/10 bg-slate-900 rounded mb-6 group-hover:bg-white group-hover:text-black transition-all">
-                            <i class="fa-solid fa-chart-line"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Desenvolvimento de Negócios</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Expansão empresarial</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Crescimento comercial</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Estruturação estratégica</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Novos mercados</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-emerald-400 border border-emerald-500/10 bg-emerald-950/20 rounded mb-6 group-hover:bg-emerald-500 group-hover:text-black transition-all">
-                            <i class="fa-solid fa-globe"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Internacionalização de Empresas</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Conexões internacionais</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Expansão para outros países</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Intermediação empresarial</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Networking estratégico</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-white border border-white/10 bg-slate-900 rounded mb-6 group-hover:bg-white group-hover:text-black transition-all">
-                            <i class="fa-solid fa-bullhorn"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Marketing Estratégico</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Posicionamento de marca</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Branding e campanhas</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Marketing político/inst.</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Comunicação de impacto</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 4 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-emerald-400 border border-emerald-500/10 bg-emerald-950/20 rounded mb-6 group-hover:bg-emerald-500 group-hover:text-black transition-all">
-                            <i class="fa-solid fa-magnifying-glass-chart"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Inteligência de Mercado</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Análise preditiva de dados</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Business Intelligence (BI)</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Monitoramento concorrencial</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Análise de comportamento</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 5 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-emerald-400 border border-emerald-500/10 bg-emerald-950/20 rounded mb-6 group-hover:bg-emerald-500 group-hover:text-black transition-all">
-                            <i class="fa-solid fa-folder-open"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Projetos e Captação</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Estruturação de projetos</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Engenharia de editais</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Captação de recursos</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Projetos de Inovação</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 6: Soluções Digitais, Sites e SaaS -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-emerald-500/20 hover:border-emerald-500/50 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-white border border-white/10 bg-slate-900 rounded mb-6 group-hover:bg-emerald-500 group-hover:text-black transition-all">
-                            <i class="fa-solid fa-laptop-code"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Sites, Software & SaaS</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Sites de alta conversão</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Plataformas e dashboards</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Sistemas sob demanda</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Automação de processos</li>
-                        </ul>
-                    </div>
-                    <a href="criacao-de-sites.html" class="text-xs text-emerald-400 hover:text-white font-semibold transition-colors pt-2 block">Criar meu site →</a>
-                </div>
-
-                <!-- Card 7 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-white border border-white/10 bg-slate-900 rounded mb-6 group-hover:bg-white group-hover:text-black transition-all">
-                            <i class="fa-solid fa-briefcase"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Consultoria Empresarial</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Planejamento estratégico</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Gestão de performance</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Engenharia de Vendas</li>
-                            <li><i class="fa-solid fa-minus text-emerald-400 mr-1.5"></i> Cultura e processos</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-
-                <!-- Card 8 -->
-                <div class="p-6 rounded bg-brand-dark/50 border border-white/5 hover:border-emerald-500/30 hover:bg-brand-dark group transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 flex items-center justify-center text-emerald-400 border border-emerald-500/10 bg-emerald-950/20 rounded mb-6 group-hover:bg-emerald-500 group-hover:text-black transition-all">
-                            <i class="fa-solid fa-handshake-angle"></i>
-                        </div>
-                        <h3 class="text-base font-bold text-white mb-3 font-heading">Networking Estratégico</h3>
-                        <ul class="space-y-2 text-xs text-slate-400 font-light mb-4">
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Relacionamento institucional</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Parcerias de alta relevância</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Conexões com o mercado</li>
-                            <li><i class="fa-solid fa-minus text-white mr-1.5"></i> Atração de oportunidades</li>
-                        </ul>
-                    </div>
-                    <a href="solucoes.html" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors pt-2 block">Saiba mais →</a>
-                </div>
-            </div>
-
-            <!-- Banner Destaque para a Página de Criação de Sites Profissionais -->
-            <div class="mt-10 p-6 sm:p-8 rounded-lg bg-gradient-to-r from-brand-dark via-slate-900/80 to-emerald-950/30 border border-emerald-500/25 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 glow-emerald">
-                <div class="space-y-2 max-w-2xl">
-                    <span class="inline-flex items-center gap-2 text-[10px] font-mono uppercase tracking-widest text-emerald-400">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Engenharia Web & Presença Digital
-                    </span>
-                    <h3 class="text-lg sm:text-xl font-bold text-white font-heading">
-                        Sua empresa precisa de um site profissional que vende 24h por dia?
-                    </h3>
-                    <p class="text-xs text-slate-400 font-light leading-relaxed">
-                        Conheça nossa divisão especializada em criação de sites de alta conversão integrados ao Google Meu Negócio e WhatsApp, sem mensalidade de aluguel.
-                    </p>
-                </div>
-                <a href="criacao-de-sites.html" class="w-full md:w-auto shrink-0 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs uppercase tracking-wider px-6 py-4 rounded transition-all text-center flex items-center justify-center gap-2">
-                    Conhecer Criação de Sites <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. DIFERENCIAIS -->
-    <section id="diferenciais" class="py-24 bg-brand-dark border-t border-b border-white/5 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <div class="lg:col-span-6 space-y-6">
-                    <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase flex items-center gap-2">
-                        <span class="w-8 h-[1px] bg-emerald-500 inline-block"></span> Vantagem Técnica
-                    </p>
-                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white leading-tight">
-                        Por que as organizações confiam na CONECTCORP para liderar sua expansão?
-                    </h2>
-                    <p class="text-slate-400 font-light text-sm leading-relaxed">
-                        Nossa abordagem combina o rigor analítico das maiores consultorias tradicionais com o dinamismo tecnológico das empresas de tecnologia SaaS, assegurando execução limpa e resultados mensuráveis.
-                    </p>
-                    
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                        <div class="flex items-start gap-3">
-                            <div class="text-emerald-400 mt-1"><i class="fa-solid fa-circle-check text-xs"></i></div>
-                            <div>
-                                <h4 class="text-white text-sm font-semibold">Visão Estratégica Aplicada</h4>
-                                <p class="text-slate-500 text-xs mt-0.5 font-light">Planejamentos sólidos baseados em dados reais.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <div class="text-emerald-400 mt-1"><i class="fa-solid fa-circle-check text-xs"></i></div>
-                            <div>
-                                <h4 class="text-white text-sm font-semibold">Abordagem Multidisciplinar</h4>
-                                <p class="text-slate-500 text-xs mt-0.5 font-light">Time sênior especializado em múltiplas verticais.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <div class="text-emerald-400 mt-1"><i class="fa-solid fa-circle-check text-xs"></i></div>
-                            <div>
-                                <h4 class="text-white text-sm font-semibold">Hub Nacional & Amazônia</h4>
-                                <p class="text-slate-500 text-xs mt-0.5 font-light">Protagonismo na transformação econômica regional.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3">
-                            <div class="text-emerald-400 mt-1"><i class="fa-solid fa-circle-check text-xs"></i></div>
-                            <div>
-                                <h4 class="text-white text-sm font-semibold">Marketing + Tech + Negócios</h4>
-                                <p class="text-slate-500 text-xs mt-0.5 font-light">Convergência analítica para máxima conversão.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="lg:col-span-6 grid grid-cols-2 gap-6 relative">
-                    <div class="absolute inset-0 bg-emerald-500/5 blur-2xl pointer-events-none rounded-full"></div>
-                    
-                    <div class="space-y-6 mt-6">
-                        <div class="p-8 rounded bg-slate-950/80 border border-white/5 flex flex-col justify-center h-44 glow-emerald">
-                            <span class="text-4xl font-extrabold text-white font-heading">98%</span>
-                            <span class="text-xs text-emerald-400 font-medium mt-1">Fidelidade Corporativa</span>
-                            <span class="text-[10px] text-slate-500 mt-0.5 font-light">Contratos de longo prazo sustentados por performance.</span>
-                        </div>
-                        <div class="p-8 rounded bg-slate-950/80 border border-white/5 flex flex-col justify-center h-44">
-                            <span class="text-4xl font-extrabold text-white font-heading">150M+</span>
-                            <span class="text-xs text-slate-300 font-medium mt-1">Captação em Inovação</span>
-                            <span class="text-[10px] text-slate-500 mt-0.5 font-light">Recursos financeiros estratégicos viabilizados.</span>
-                        </div>
-                    </div>
-                    
-                    <div class="space-y-6">
-                        <div class="p-8 rounded bg-slate-950/80 border border-white/5 flex flex-col justify-center h-44">
-                            <span class="text-4xl font-extrabold text-white font-heading">45+</span>
-                            <span class="text-xs text-slate-300 font-medium mt-1">SaaS & Dashboards BI</span>
-                            <span class="text-[10px] text-slate-500 mt-0.5 font-light">Sistemas customizados e implantados com sucesso.</span>
-                        </div>
-                        <div class="p-8 rounded bg-slate-950/80 border border-white/5 flex flex-col justify-center h-44 border-emerald-950">
-                            <span class="text-4xl font-extrabold text-emerald-400 font-heading">10+</span>
-                            <span class="text-xs text-white font-medium mt-1">Setores Impactados</span>
-                            <span class="text-[10px] text-slate-500 mt-0.5 font-light">Do setor público à indústria e terceiro setor.</span>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. PORTFÓLIO / CASES -->
-    <section id="portfolio" class="py-24">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
-                <div class="space-y-3">
-                    <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase">Soluções Proprietárias</p>
-                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Cases de Sucesso & Produtos Digitais</h2>
-                </div>
-                <span class="text-xs text-slate-500 max-w-xs font-light text-left md:text-right">Estruturação de ecossistemas inteligentes voltados à eficiência, controle institucional e escala comercial.</span>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Case 1 -->
-                <div class="group rounded overflow-hidden bg-brand-dark border border-white/5 flex flex-col h-full hover:border-emerald-500/20 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-slate-900 to-brand-dark relative flex items-center justify-center p-6 border-b border-white/5 overflow-hidden">
-                        <div class="absolute inset-0 opacity-5 font-mono text-[8px] p-2 overflow-hidden select-none">SELECT * FROM gov_metrics WHERE status = 'optimized';</div>
-                        <span class="font-heading font-extrabold text-xl tracking-wider text-emerald-400">ATLAS <span class="text-white">GOV</span></span>
-                    </div>
-                    <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
-                        <div class="space-y-2">
-                            <div class="inline-block px-2 py-0.5 rounded bg-emerald-950/50 text-emerald-400 font-mono text-[9px] uppercase tracking-wider">GovTech & BI</div>
-                            <h4 class="text-white font-bold text-base font-heading">Atlas Gov</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Dashboard inteligente voltado para monitoramento preditivo e inteligência analítica em governança e gestão eficiente.</p>
-                        </div>
-                        <div class="pt-4 border-t border-white/5 flex items-center justify-between">
-                            <span class="text-[11px] font-medium text-slate-300"><i class="fa-solid fa-arrow-up-right-dots mr-1"></i> +40% de eficiência</span>
-                            <a href="solucoes.html#atlas-gov" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors">Saiba mais</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 2 -->
-                <div class="group rounded overflow-hidden bg-brand-dark border border-white/5 flex flex-col h-full hover:border-emerald-500/20 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-slate-900 to-brand-dark relative flex items-center justify-center p-6 border-b border-white/5 overflow-hidden">
-                        <div class="absolute w-20 h-20 rounded-full border border-white/5 animate-ping"></div>
-                        <span class="font-heading font-black text-xl tracking-tight text-white">SYS<span class="text-emerald-400">.HUB</span></span>
-                    </div>
-                    <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
-                        <div class="space-y-2">
-                            <div class="inline-block px-2 py-0.5 rounded bg-slate-900 text-slate-300 font-mono text-[9px] uppercase tracking-wider">SaaS & CRM</div>
-                            <h4 class="text-white font-bold text-base font-heading">SYS.HUB</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Solução integrada para automação de processos internos, funil de prospecção e controle tático comercial multicanais.</p>
-                        </div>
-                        <div class="pt-4 border-t border-white/5 flex items-center justify-between">
-                            <span class="text-[11px] font-medium text-emerald-400"><i class="fa-solid fa-chart-line mr-1"></i> Redução de CAC</span>
-                            <a href="solucoes.html#sys-hub" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors">Saiba mais</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 3 -->
-                <div class="group rounded overflow-hidden bg-brand-dark border border-white/5 flex flex-col h-full hover:border-emerald-500/20 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-slate-900 to-brand-dark relative flex items-center justify-center p-6 border-b border-white/5 overflow-hidden">
-                        <span class="font-heading font-light text-2xl tracking-widest text-slate-300">GOV<span class="font-bold text-emerald-400">3</span></span>
-                    </div>
-                    <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
-                        <div class="space-y-2">
-                            <div class="inline-block px-2 py-0.5 rounded bg-slate-900 text-slate-400 font-mono text-[9px] uppercase tracking-wider">Estratégia Legal</div>
-                            <h4 class="text-white font-bold text-base font-heading">Gov3</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Programa especializado em relações institucionais éticas e estruturação de projetos customizados junto ao Terceiro Setor.</p>
-                        </div>
-                        <div class="pt-4 border-t border-white/5 flex items-center justify-between">
-                            <span class="text-[11px] font-medium text-slate-300"><i class="fa-solid fa-shield mr-1"></i> 100% em Conformidade</span>
-                            <a href="solucoes.html#gov3" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors">Saiba mais</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 4 -->
-                <div class="group rounded overflow-hidden bg-brand-dark border border-white/5 flex flex-col h-full hover:border-emerald-500/20 transition-all duration-300">
-                    <div class="h-44 bg-gradient-to-br from-emerald-950/30 to-brand-dark relative flex items-center justify-center p-6 border-b border-white/5 overflow-hidden">
-                        <span class="font-heading font-medium text-lg tracking-tight text-white">ATLAS <span class="text-emerald-400 font-extrabold">BUSINESS</span></span>
-                    </div>
-                    <div class="p-6 flex flex-col justify-between flex-grow space-y-4">
-                        <div class="space-y-2">
-                            <div class="inline-block px-2 py-0.5 rounded bg-emerald-950/40 text-emerald-400 font-mono text-[9px] uppercase tracking-wider">Inteligência Competitiva</div>
-                            <h4 class="text-white font-bold text-base font-heading">Atlas Business</h4>
-                            <p class="text-xs text-slate-400 font-light leading-relaxed">Ambiente avançado de Big Data voltado para extração de tendências corporativas de consumo e mapeamento de nichos.</p>
-                        </div>
-                        <div class="pt-4 border-t border-white/5 flex items-center justify-between">
-                            <span class="text-[11px] font-medium text-emerald-400"><i class="fa-solid fa-bolt mr-1"></i> Dados Preditivos</span>
-                            <a href="solucoes.html#atlas-business" class="text-xs text-emerald-400 hover:text-white font-medium transition-colors">Saiba mais</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================================================= -->
-    <!-- 6. SLIDE INFINITO DE CLIENTES (APENAS LOGOS RODANDO, SEM TEXTO)           -->
-    <!-- ========================================================================= -->
-    <section id="clientes" class="py-12 border-t border-b border-white/5 bg-brand-dark/20 relative overflow-hidden w-full marquee-wrapper">
-        <!-- Degradê lateral para suavizar a entrada e saída das logos -->
-        <div class="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-[#020408] to-transparent z-10 pointer-events-none"></div>
-        <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-[#020408] to-transparent z-10 pointer-events-none"></div>
-        
-        <div class="flex overflow-hidden select-none w-full">
-            <!-- ADICIONE SUAS LOGOS APENAS AQUI DENTRO (O script no final duplica sozinho para o loop infinito) -->
-            <div id="logos-track" class="flex items-center gap-16 px-8 animate-marquee shrink-0 min-w-full justify-around">
-                
-                <img src="clientes/logoarke.png" alt="ARKE Energia" class="h-12 w-auto object-contain rounded opacity-85 hover:opacity-100 transition-opacity">
-
-                <!-- Exemplos prontos: basta descomentar (tira e colocar o nome do arquivo da sua logo -->
-                                <img src="clientes/logomatheus.png" alt="Dr. Matheus" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logomagna.png" alt="Magna dos Anjos" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logoandre.png" alt="Pedrosa Advocacia" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logofcr.png" alt="Faculdade Católica de Rondônia" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logoapreno.png" alt="APRENO" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                 <img src="clientes/logoaascam.png" alt="AASCAM" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logoinapac.png" alt="INAPAC" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logopaepai.png" alt="PAEPAI" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logounir.png" alt="Universidade Federal de Rondônia - UNIR" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logohub.png" alt="HUB RO" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logogovro.png" alt="Governo do Estado de Rondônia" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logofapero.png" alt="Fundação de Amparo a Pesquisa de Rondônia" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                 <img src="clientes/logojt.png" alt="JT Transportes" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                <img src="clientes/logoibres.png" alt="Instituto Bombeiros de Responsabilidade" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                 <img src="clientes/logoecotrace.png" alt="Ecotrace" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                  <img src="clientes/logolettera.png" alt="Lettera Comunicação" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                   <img src="clientes/logoroumie.png" alt="Roumiê Advocacia" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                    <img src="clientes/logoadpvh.png" alt="Agência de Desenvolvimento de Porto Velho" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                     <img src="clientes/logoarpv.png" alt="Agência Reguladora de Porto Velho" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                      <img src="clientes/logomagoo.png" alt="Magoo Candles" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                       <img src="clientes/logomasttermoto.png" alt="Mastter Moto" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                        <img src="clientes/logoalphaclin.png" alt="AlphaClin" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-                                         <img src="clientes/logounip.png" alt="Universidade Paulista" class="h-12 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity">
-
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. AMAZÔNIA E INOVAÇÃO -->
-    <section id="amazonia" class="py-28 bg-gradient-to-b from-black via-[#03070f] to-black relative overflow-hidden">
-        <div class="absolute inset-0 opacity-5 mix-blend-screen bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?q=80&w=1000&auto=format&fit=crop');"></div>
-
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="max-w-3xl mx-auto text-center space-y-8">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/60 border border-emerald-500/20 text-[10px] font-bold text-emerald-400 uppercase tracking-widest">
-                    Vanguarda Econômica Regional
-                </div>
-                
-                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                    “Inovação e desenvolvimento também nascem da <span class="bg-gradient-to-r from-emerald-400 via-emerald-200 to-white bg-clip-text text-transparent">Amazônia</span>.”
-                </h2>
-                
-                <p class="text-slate-300 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
-                    A CONECTCORP integra preservação de ativos e bioeconomia robusta ao ecossistema de dados industriais, uso estratégico de novas tecnologias e atração de capital corporativo focado em transformação sustentável de alta performance.
-                </p>
-
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 text-left">
-                    <div class="p-4 border-l border-emerald-500/20 bg-slate-900/40 rounded-r">
-                        <span class="text-xs font-bold text-white block uppercase tracking-wider font-heading">Bioeconomia</span>
-                        <span class="text-slate-400 text-xs mt-1 block font-light">Matrizes tecnológicas limpas e integradas.</span>
-                    </div>
-                    <div class="p-4 border-l border-emerald-500/20 bg-slate-900/40 rounded-r">
-                        <span class="text-xs font-bold text-emerald-400 block uppercase tracking-wider font-heading">Tecnologia</span>
-                        <span class="text-slate-400 text-xs mt-1 block font-light">Uso de sensoriamento e métricas de dados.</span>
-                    </div>
-                    <div class="p-4 border-l border-emerald-500/20 bg-slate-900/40 rounded-r">
-                        <span class="text-xs font-bold text-white block uppercase tracking-wider font-heading">Hub Global</span>
-                        <span class="text-slate-400 text-xs mt-1 block font-light">Atração de fundos internacionais de investimento.</span>
-                    </div>
-                    <div class="p-4 border-l border-emerald-500/20 bg-slate-900/40 rounded-r">
-                        <span class="text-xs font-bold text-emerald-400 block uppercase tracking-wider font-heading">ESG Estratégico</span>
-                        <span class="text-slate-400 text-xs mt-1 block font-light">Conformidade e valor de mercado sustentável.</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 8. QUEM SOU -->
-    <section id="quem-sou" class="py-24 bg-brand-dark/20 border-t border-b border-white/5 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-   <!-- Box de Imagem / Headshot Executivo -->
-                <div class="lg:col-span-5 flex justify-center">
-                    <div class="relative group max-w-sm w-full aspect-[4/5] rounded border border-white/10 bg-slate-900/30 overflow-hidden glow-emerald">
-                        <img src="DSC08606.jpg" alt="Aldo Melo" class="absolute inset-0 w-full h-full object-cover object-top z-10 transition-transform duration-500 group-hover:scale-[1.02]">
-                        <div class="absolute inset-0 border border-emerald-500/10 z-20 pointer-events-none"></div>
-                    </div>
-                </div>
-                
-                <!-- Perfil Executivo / Minibio -->
-                <div class="lg:col-span-7 space-y-6">
-                    <p class="text-xs font-semibold tracking-widest text-emerald-400 uppercase flex items-center gap-2">
-                        <span class="w-8 h-[1px] bg-emerald-500 inline-block"></span> Liderança Executiva
-                    </p>
-                    <div class="space-y-1">
-                        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white font-heading">Aldo Melo</h2>
-                        <p class="text-emerald-400 text-sm font-medium tracking-wide">Fundador & Estrategista Corporativo</p>
-                    </div>
-                    <p class="text-slate-400 font-light text-sm leading-relaxed">
-                        Estrategista de marketing e consultor de negócios especializado em inteligência de mercado, estruturação de projetos de alta complexidade e internacionalização de empresas. À frente da CONECTCORP, lidera o desenvolvimento de soluções corporativas analíticas e articulações estratégicas, conectando organizações tradicionais, hubs e novos mercados a matrizes sustentáveis de escala e valor econômico de longo prazo.
-                    </p>
-                    <p class="text-slate-400 font-light text-sm leading-relaxed">
-                        Com ampla experiência no desenho de planos táticos e ferramentas de Business Intelligence, combina profundo rigor analítico a ecossistemas tecnológicos modernos, transformando desafios complexos de governança em vantagens mercadológicas competitivas e perenes.
-                    </p>
-                    <div class="pt-2 flex items-center gap-6">
-                        <a href="https://www.linkedin.com/in/aldomelo/" target="_blank" rel="noopener noreferrer" class="text-xs text-white hover:text-emerald-400 font-medium transition-colors inline-flex items-center gap-2">
-                            <i class="fa-brands fa-linkedin text-sm"></i> Conectar no LinkedIn
-                        </a>
-                        <a href="https://www.instagram.com/aldomelllo/" target="_blank" rel="noopener noreferrer" class="text-xs text-white hover:text-emerald-400 font-medium transition-colors inline-flex items-center gap-2">
-                            <i class="fa-brands fa-instagram text-sm"></i> Seguir no Instagram
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- 9. CTA FINAL -->
-    <section id="contato" class="py-28 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-[#030611] to-black pointer-events-none"></div>
-        
-        <div class="max-w-4xl mx-auto px-6 text-center relative z-10 space-y-8">
-            <h2 class="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-                Sua organização está pronta para o próximo nível?
+    <!-- 2. A DOR REAL / POSICIONAMENTO ANTI-VAREJÃO -->
+    <section id="metodo" class="section section-light">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div style="max-width: 660px;">
+            <span class="eyebrow">O Custo do Achismo</span>
+            <h2 class="display-lg mt-4">
+              Bater cabeça sozinho custa mais caro do que contratar estratégia.
             </h2>
-            <p class="text-slate-400 text-sm sm:text-base font-light max-w-xl mx-auto leading-relaxed">
-                Agende uma audiência estratégica com nosso comitê técnico e desenhe a arquitetura comercial ideal para a expansão do seu modelo de negócio.
-            </p>
-            
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-                <a href="https://wa.me/5569984713784" target="_blank" class="w-full sm:w-auto bg-white hover:bg-slate-200 text-black font-semibold text-sm tracking-wide px-8 py-4 rounded transition-all shadow-lg flex items-center justify-center gap-2">
-                    <i class="fa-regular fa-calendar-check"></i> Agendar reunião
-                </a>
-                <a href="https://wa.me/5569984713784" target="_blank" class="w-full sm:w-auto bg-emerald-950/80 hover:bg-emerald-900 text-white border border-emerald-500/30 font-medium text-sm tracking-wide px-8 py-4 rounded transition-all flex items-center justify-center gap-2">
-                    <i class="fa-brands fa-whatsapp text-emerald-400"></i> Falar no WhatsApp
-                </a>
-            </div>
+          </div>
+          <p class="lead" style="max-width: 460px;">
+            A maioria dos empresários domina a entrega técnica do próprio negócio, mas perde margem todos os meses por tentar resolver posicionamento, vendas e crescimento na tentativa e erro.
+          </p>
         </div>
+
+        <div class="grid-3">
+          <article class="arch-card-light" data-reveal data-reveal-delay="1">
+            <span class="step-num">01 / PONTO CEGO OPERACIONAL</span>
+            <h3 class="display-md mt-4">Quem está dentro do balcão não vê o vazamento</h3>
+            <p class="mt-4" style="font-size: 0.94rem; color: var(--ink-soft-light);">
+              Você resolve incêndios todos os dias, fecha o mês exausto e sente que o faturamento não acompanha o seu esforço. Sem olhar externo técnico, gargalos comerciais e de oferta passam despercebidos por anos.
+            </p>
+          </article>
+
+          <article class="arch-card-light" data-reveal data-reveal-delay="2">
+            <span class="step-num">02 / FORA DO VAREJÃO DE MARKETING</span>
+            <h3 class="display-md mt-4">Pacote de post não sustenta uma empresa</h3>
+            <p class="mt-4" style="font-size: 0.94rem; color: var(--ink-soft-light);">
+              Contratar quem só entrega artes e promessas prontas transforma marketing em despesa. Nós não vendemos volume de postagens: estruturamos estratégia real conectada à sua margem, ao seu público e ao fechamento comercial.
+            </p>
+          </article>
+
+          <article class="arch-card-light" data-reveal data-reveal-delay="3">
+            <span class="step-num">03 / LÓGICA + RECEITA, − INVESTIMENTO</span>
+            <h3 class="display-md mt-4">Mais caixa sem necessariamente queimar verba</h3>
+            <p class="mt-4" style="font-size: 0.94rem; color: var(--ink-soft-light);">
+              O objetivo da Metodologia Geração de Receitas é entrar no negócio e identificar caminhos concretos para faturar mais otimizando o que já existe — antes de exigir grandes aportes em mídia ou estrutura.
+            </p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- 10. RODAPÉ -->
-    <footer class="bg-[#010307] border-t border-white/5 pt-16 pb-8 text-xs text-slate-500 font-light">
-        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-white/5">
-            
-            <!-- Branding -->
-            <div class="md:col-span-4 space-y-5">
-                <div class="flex items-center select-none">
-                    <img src="CONECTCORP branco.png" alt="CONECTCORP" class="h-8 object-contain">
-                </div>
-                <p class="leading-relaxed max-w-xs text-slate-400">
-                    Inteligência competitiva, estruturação de projetos multidisciplinares e conexões mercadológicas voltadas para expansão corporativa e governança robusta.
-                </p>
-                <div class="flex items-center gap-4 pt-2 text-slate-400">
-                    <a href="https://www.linkedin.com/in/aldomelo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
-                    <a href="https://www.instagram.com/aldomelllo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-instagram text-sm"></i></a>
-                </div>
-            </div>
-
-            <!-- Verticais -->
-            <div class="md:col-span-2 space-y-3">
-                <span class="font-heading font-semibold text-white tracking-wider block text-[11px] uppercase">Soluções</span>
-                <ul class="space-y-2 text-slate-400">
-                    <li><a href="solucoes.html" class="hover:text-white transition-colors">Desenvolvimento</a></li>
-                    <li><a href="solucoes.html" class="hover:text-white transition-colors">Internacionalização</a></li>
-                    <li><a href="solucoes.html" class="hover:text-white transition-colors">BI & Analytics</a></li>
-                    <li><a href="criacao-de-sites.html" class="text-emerald-400 hover:text-white transition-colors">Criação de Sites</a></li>
-                </ul>
-            </div>
-
-            <!-- Institucional -->
-            <div class="md:col-span-2 space-y-3">
-                <span class="font-heading font-semibold text-white tracking-wider block text-[11px] uppercase">Corporativo</span>
-                <ul class="space-y-2 text-slate-400">
-                    <li><a href="#sobre" class="hover:text-white transition-colors">Quem Somos</a></li>
-                    <li><a href="#clientes" class="hover:text-white transition-colors">Clientes Atendidos</a></li>
-                    <li><a href="#portfolio" class="hover:text-white transition-colors">Cases de Sucesso</a></li>
-                    <li><a href="#amazonia" class="hover:text-white transition-colors">Amazônia Moderna</a></li>
-                </ul>
-            </div>
-
-            <!-- Contato / Localização -->
-            <div class="md:col-span-4 space-y-3">
-                <span class="font-heading font-semibold text-white tracking-wider block text-[11px] uppercase">Sede & Contato</span>
-                <ul class="space-y-2 text-slate-400">
-                    <li class="flex items-start gap-2">
-                        <i class="fa-solid fa-location-dot mt-0.5 text-emerald-400"></i>
-                        <span>Porto Velho – Rondônia – Brasil</span>
-                    </li>
-                    <li class="flex items-center gap-2">
-                        <i class="fa-regular fa-envelope text-white"></i>
-                        <span>contato@conectcorp.com.br</span>
-                    </li>
-                    <li class="flex items-center gap-2">
-                        <i class="fa-brands fa-whatsapp text-emerald-400"></i>
-                        <a href="https://wa.me/5569984713784" target="_blank" class="hover:text-white transition-colors">+55 (69) 98471-3784</a>
-                    </li>
-                </ul>
-            </div>
-
+    <!-- 3. OS 3 FORMATOS DA CONSULTORIA + PROJETO PERSONALIZADO -->
+    <section id="formatos" class="section section-paper" style="border-top: 1px solid var(--border-light);">
+      <div class="container">
+        <div class="section-head-split" data-reveal>
+          <div style="max-width: 680px;">
+            <span class="eyebrow">Um Método, Três Formatos</span>
+            <h2 class="display-lg mt-4">
+              Como aplicamos a Metodologia Geração de Receitas na sua empresa
+            </h2>
+            <p class="lead mt-4">
+              O método estratégico é único. O formato de execução se adapta à maturidade da sua equipe, à velocidade que você precisa e ao orçamento disponível.
+            </p>
+          </div>
+          <div style="flex-shrink: 0;">
+            <img src="assets/img/logo-geracao-receitas-dark.png" alt="Metodologia Geração de Receitas" width="240" height="60" style="height: 52px; width: auto;">
+          </div>
         </div>
 
-        <!-- Rodapé Legal -->
-        <div class="max-w-7xl mx-auto px-6 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px]">
-            <span>&copy; 2026 CONECTCORP. Todos os direitos reservados.</span>
-            <div class="flex items-center gap-6">
-                <a href="#" class="hover:text-white transition-colors">Política de Privacidade</a>
-                <a href="#" class="hover:text-white transition-colors">Termos de Uso</a>
-                <a href="#" class="hover:text-white transition-colors">Conformidade LGPD</a>
+        <div class="grid-3">
+          <!-- FORMATO 1 -->
+          <article class="arch-card-light" style="display: flex; flex-direction: column; justify-content: space-between;" data-reveal data-reveal-delay="1">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span class="step-num">FORMATO 01</span>
+                <span style="font-size: 0.74rem; font-weight: 600; color: var(--ink-muted-light); text-transform: uppercase; letter-spacing: 0.08em;">Direção Clara</span>
+              </div>
+              <h3 class="display-md mt-4">Consultoria Executiva</h3>
+              <p class="mt-3" style="font-size: 0.88rem; font-weight: 600; color: var(--accent-gr);">
+                Ideal para empresas que já possuem equipe executora, mas precisam de direção clara.
+              </p>
+              <p class="mt-4" style="font-size: 0.93rem; color: var(--ink-soft-light); line-height: 1.68;">
+                Realizamos uma imersão no negócio para identificar gargalos ocultos e oportunidades imediatas. Ao final, entregamos um plano de ação prático e exclusivo com o passo a passo exato do que precisa ser feito, deixando sua equipe pronta para executar com segurança.
+              </p>
+
+              <ul class="check-list mt-6" style="padding-top: 20px; border-top: 1px solid var(--border-light); color: var(--ink-soft-light);">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Imersão estratégica no modelo de negócio e comercial</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Mapeamento de gargalos ocultos e receitas imediatas</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Plano de ação prático, priorizado e pronto para execução</span>
+                </li>
+              </ul>
             </div>
+
+            <div class="mt-8">
+              <a href="#contato" data-select-offer="Consultoria Executiva" class="btn btn-outline-light btn-full">
+                Avaliar Consultoria Executiva
+              </a>
+            </div>
+          </article>
+
+          <!-- FORMATO 2 (DESTAQUE) -->
+          <article class="arch-card-light arch-card-featured" style="display: flex; flex-direction: column; justify-content: space-between;" data-reveal data-reveal-delay="2">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span class="step-num" style="color: #34D399;">FORMATO 02</span>
+                <span style="font-size: 0.72rem; font-weight: 600; color: #34D399; text-transform: uppercase; letter-spacing: 0.08em;">Mais Procurado</span>
+              </div>
+              <h3 class="display-md mt-4 text-white">Implementação Guiada</h3>
+              <p style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-muted-dark); margin-top: 4px;">GERAÇÃO DE RECEITAS</p>
+              <p class="mt-3" style="font-size: 0.88rem; font-weight: 600; color: #34D399;">
+                Ideal para negócios que querem autonomia, mas com segurança na execução.
+              </p>
+              <p class="mt-4" style="font-size: 0.93rem; color: var(--ink-soft-dark); line-height: 1.68;">
+                Não deixamos o plano engavetado. Acompanhamos de perto a rotina da sua operação enquanto sua equipe coloca as estratégias em prática. Validamos cada etapa, ajustamos o que não funciona e garantimos que o processo seja implementado sem retrabalho.
+              </p>
+
+              <ul class="check-list mt-6" style="padding-top: 20px; border-top: 1px solid var(--border-dark); color: var(--ink-soft-dark);">
+                <li>
+                  <svg class="check-icon" style="color:#34D399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Diagnóstico + plano de ação sob a Metodologia Geração de Receitas</span>
+                </li>
+                <li>
+                  <svg class="check-icon" style="color:#34D399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Acompanhamento recorrente da equipe na rotina operacional</span>
+                </li>
+                <li>
+                  <svg class="check-icon" style="color:#34D399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Validação de entregas, correção de rota rápida e zero retrabalho</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8">
+              <a href="#contato" data-select-offer="Implementação Guiada — Geração de Receitas" class="btn btn-primary btn-full">
+                Avaliar Implementação Guiada
+              </a>
+            </div>
+          </article>
+
+          <!-- FORMATO 3 -->
+          <article class="arch-card-light" style="display: flex; flex-direction: column; justify-content: space-between;" data-reveal data-reveal-delay="3">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span class="step-num">FORMATO 03</span>
+                <span style="font-size: 0.74rem; font-weight: 600; color: var(--ink-muted-light); text-transform: uppercase; letter-spacing: 0.08em;">Máxima Velocidade</span>
+              </div>
+              <h3 class="display-md mt-4">Execução Híbrida</h3>
+              <p style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-muted-light); margin-top: 4px;">GERAÇÃO DE RECEITAS</p>
+              <p class="mt-3" style="font-size: 0.88rem; font-weight: 600; color: var(--accent-gr);">
+                Ideal para operações que precisam de velocidade e braço técnico especializado.
+              </p>
+              <p class="mt-4" style="font-size: 0.93rem; color: var(--ink-soft-light); line-height: 1.68;">
+                Unimos forças com o seu time em uma matriz clara de responsabilidades. Enquanto sua equipe cuida das rotinas internas, nossa consultoria assume a linha de frente das entregas estratégicas e técnicas, acelerando a maturidade do projeto e os resultados financeiros.
+              </p>
+
+              <ul class="check-list mt-6" style="padding-top: 20px; border-top: 1px solid var(--border-light); color: var(--ink-soft-light);">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Matriz clara de responsabilidades entre seu time e a CONECTCORP</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Assumimos a linha de frente das entregas estratégicas e técnicas</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Aceleração de tração, governança e resultados financeiros</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8">
+              <a href="#contato" data-select-offer="Execução Híbrida — Geração de Receitas" class="btn btn-dark btn-full">
+                Avaliar Execução Híbrida
+              </a>
+            </div>
+          </article>
         </div>
-    </footer>
 
-    <!-- Script automático para manter o loop contínuo das logos sem precisar duplicar o código manualmente -->
-    <script>
-        const logosTrack = document.getElementById('logos-track');
-        if (logosTrack) {
-            const clone = logosTrack.cloneNode(true);
-            clone.removeAttribute('id');
-            clone.setAttribute('aria-hidden', 'true');
-            logosTrack.parentElement.appendChild(clone);
-        }
-    </script>
+        <!-- 4º BLOCO: SERVIÇO PERSONALIZADO (ORÇAMENTO PONTUAL) -->
+        <div id="personalizados" class="custom-strip" data-reveal>
+          <div>
+            <span class="step-num">04 / ESCOPO & ORÇAMENTO PONTUAL</span>
+            <h3 class="display-md mt-3">Projetos Estratégicos Personalizados</h3>
+            <p class="mt-3" style="font-size: 0.95rem; color: var(--ink-soft-light); max-width: 660px;">
+              Para demandas especiais fora da consultoria contínua — projetos com início, meio e fim, conduzidos diretamente com nossa experiência prática e cases comprovados no setor privado, público e institucional.
+            </p>
+            <div class="tag-row">
+              <span class="tag-chip">Comunicação Institucional</span>
+              <span class="tag-chip">Marketing Político</span>
+              <span class="tag-chip">Gestão de Comunicação para Eventos</span>
+              <span class="tag-chip">Articulação & Expansão de Negócios</span>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <a href="#contato" data-select-offer="Projeto Personalizado (Orçamento Pontual)" class="btn btn-dark btn-lg btn-full">
+              Solicitar Orçamento Pontual
+            </a>
+            <span style="font-size: 0.78rem; color: var(--ink-muted-light); text-align: center;">
+              Escopo desenhado sob medida após reunião de alinhamento.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- 4. CLIENTES & INSTITUIÇÕES (24 LOGOS PRESERVADAS E FÁCEIS DE EXPANDIR) -->
+    <section id="clientes" class="section-compact section-surface">
+      <div class="container" data-reveal>
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px;">
+          <span class="eyebrow">Histórico Comprovado</span>
+          <h2 class="display-md text-white">Empresas, instituições e projetos que confiam na nossa entrega</h2>
+        </div>
+      </div>
+
+      <div class="marquee-shell" aria-label="Clientes e organizações atendidas pela CONECTCORP">
+        <div class="marquee-viewport">
+          <!-- Para adicionar novos clientes: basta inserir uma nova tag <img> dentro desta div. O loop infinito duplica automaticamente. -->
+          <div id="clients-marquee-track" class="marquee-track">
+            <img src="clientes/logoarke.png" alt="ARKE Energia" class="client-logo-item">
+            <img src="clientes/logomatheus.png" alt="Dr. Matheus Queiroz" class="client-logo-item">
+            <img src="clientes/logomagna.png" alt="Magna dos Anjos" class="client-logo-item client-logo-card">
+            <img src="clientes/logoandre.png" alt="Pedrosa Advocacia" class="client-logo-item">
+            <img src="clientes/logofcr.png" alt="Faculdade Católica de Rondônia" class="client-logo-item">
+            <img src="clientes/logoapreno.png" alt="APRENO" class="client-logo-item">
+            <img src="clientes/logoaascam.png" alt="AASCAM" class="client-logo-item">
+            <img src="clientes/logoinapac.png" alt="INAPAC" class="client-logo-item">
+            <img src="clientes/logopaepai.png" alt="PAEPAI" class="client-logo-item">
+            <img src="clientes/logounir.png" alt="Universidade Federal de Rondônia - UNIR" class="client-logo-item">
+            <img src="clientes/logohub.png" alt="HUB RO" class="client-logo-item">
+            <img src="clientes/logogovro.png" alt="Governo do Estado de Rondônia" class="client-logo-item">
+            <img src="clientes/logofapero.png" alt="Fundação de Amparo à Pesquisa de Rondônia - FAPERO" class="client-logo-item">
+            <img src="clientes/logojt.png" alt="JT Transportes" class="client-logo-item">
+            <img src="clientes/logoibres.png" alt="Instituto Bombeiros de Responsabilidade Social" class="client-logo-item">
+            <img src="clientes/logoecotrace.png" alt="Ecotrace" class="client-logo-item">
+            <img src="clientes/logolettera.png" alt="Lettera Comunicação" class="client-logo-item">
+            <img src="clientes/logoroumie.png" alt="Roumiê Advocacia" class="client-logo-item">
+            <img src="clientes/logoadpvh.png" alt="Agência de Desenvolvimento de Porto Velho" class="client-logo-item">
+            <img src="clientes/logoarpv.png" alt="Agência Reguladora de Porto Velho" class="client-logo-item">
+            <img src="clientes/logomagoo.png" alt="Magoo Candles" class="client-logo-item">
+            <img src="clientes/logomasttermoto.png" alt="Mastter Moto" class="client-logo-item">
+            <img src="clientes/logoalphaclin.png" alt="AlphaClin" class="client-logo-item">
+            <img src="clientes/logounip.png" alt="Universidade Paulista - UNIP" class="client-logo-item">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ECOSSISTEMA CONECTCORP (SEPARAÇÃO LIMPA DOS BRAÇOS) -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Ecossistema Especializado</span>
+          <h2 class="display-lg mt-4">Dois braços complementares. Propostas independentes.</h2>
+          <p class="lead mt-4">
+            Além da consultoria estratégica da CONECTCORP, operamos divisões dedicadas para quem precisa de presença digital profissional ou sistemas sob medida — cada uma com escopo, equipe e foco próprios.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- BRAÇO 1: AGÊNCIA -->
+          <article class="arch-card" style="display: flex; flex-direction: column; justify-content: space-between;" data-reveal data-reveal-delay="1">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+                <span class="step-num" style="color: var(--ag-teal);">BRAÇO DIGITAL</span>
+                <span class="tag-chip tag-chip-dark">Presença & Autoridade</span>
+              </div>
+              <h3 class="display-md mt-6 text-white">CONECTCORP Agência</h3>
+              <p class="mt-4" style="color: var(--ink-soft-dark); font-size: 0.94rem;">
+                Para empresas e profissionais que precisam estruturar uma imagem impecável no digital com rapidez, transparência e alto padrão — do <strong>Site Pro</strong> ao <strong>Combo +Autoridade</strong> e <strong>Site Premium</strong> personalizável.
+              </p>
+              <div class="tag-row">
+                <span class="tag-chip tag-chip-dark">Site Pro</span>
+                <span class="tag-chip tag-chip-dark">Identidade Visual</span>
+                <span class="tag-chip tag-chip-dark">E-mail Profissional</span>
+                <span class="tag-chip tag-chip-dark">Combo +Autoridade</span>
+                <span class="tag-chip tag-chip-dark">Site Premium</span>
+              </div>
+            </div>
+            <div class="mt-8">
+              <a href="agencia.html" class="btn btn-teal">
+                Conhecer a CONECTCORP Agência
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- BRAÇO 2: SOFTWARES -->
+          <article class="arch-card" style="display: flex; flex-direction: column; justify-content: space-between;" data-reveal data-reveal-delay="2">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+                <span class="step-num">BRAÇO DE TECNOLOGIA</span>
+                <span class="tag-chip tag-chip-dark">SaaS & Sob Medida</span>
+              </div>
+              <h3 class="display-md mt-6 text-white">CONECTCORP Softwares</h3>
+              <p class="mt-4" style="color: var(--ink-soft-dark); font-size: 0.94rem;">
+                Nossa divisão de engenharia de software e plataformas proprietárias em operação — construindo sistemas de gestão, CRM, BI e automações sob medida para operações que exigem controle real.
+              </p>
+              <div class="tag-row">
+                <span class="tag-chip tag-chip-dark">SYS.HUB</span>
+                <span class="tag-chip tag-chip-dark">Atlas Gov</span>
+                <span class="tag-chip tag-chip-dark">Atlas Business</span>
+                <span class="tag-chip tag-chip-dark">Sistemas Sob Medida</span>
+              </div>
+            </div>
+            <div class="mt-8">
+              <a href="softwares.html" class="btn btn-outline-dark">
+                Explorar Divisão de Softwares
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LIDERANÇA EXECUTIVA: ALDO MELO -->
+    <section id="sobre" class="section section-surface">
+      <div class="container founder-grid">
+        <div data-reveal>
+          <div class="founder-frame">
+            <img src="assets/img/aldo-melo.jpg" alt="Aldo Melo — Fundador e Estrategista da CONECTCORP" width="1000" height="1500" loading="lazy">
+            <div class="founder-caption">
+              <div>
+                <strong style="font-family: var(--font-display); font-size: 0.95rem; color: #FFFFFF; display: block;">Aldo Melo</strong>
+                <span style="font-size: 0.76rem; color: var(--ink-soft-dark);">Fundador • CONECTCORP</span>
+              </div>
+              <span class="step-num">DESDE 2017</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-reveal data-reveal-delay="1">
+          <span class="eyebrow">Quem Conduz a Estratégia</span>
+          <h2 class="display-lg mt-4">Estratégia prática, construída no campo de batalha dos negócios.</h2>
+          <p class="lead mt-6">
+            À frente da CONECTCORP desde 2017, Aldo Melo atua diretamente com empresários, lideranças e instituições para transformar operações travadas em estruturas previsíveis de geração de receita.
+          </p>
+          <p class="mt-4" style="color: var(--ink-soft-dark); font-size: 0.96rem; line-height: 1.75;">
+            Com atuação consolidada em mais de 120 projetos — passando por empresas privadas, universidades, órgãos públicos, campanhas políticas e projetos de inovação na Amazônia — desenvolveu a <strong class="text-white">Metodologia Geração de Receitas</strong> para entregar ao empresário o que o mercado raramente entrega: clareza executiva, plano aplicável e foco obsessivo em caixa.
+          </p>
+
+          <div class="hero-actions mt-8">
+            <a href="https://www.linkedin.com/in/aldomelo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+              LinkedIn
+            </a>
+            <a href="https://www.instagram.com/aldomelllo/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-sm">
+              Instagram @aldomelllo
+            </a>
+            <a href="https://calendar.app.google/NRbT7Jq1g4trmvdr7" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Agendar Reunião Estratégica
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FORMULÁRIO DE DIAGNÓSTICO + WHATSAPP + PIXEL -->
+    <section id="contato" class="section section-dark">
+      <div class="container">
+        <div class="lead-box" data-reveal>
+          <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 32px;">
+            <div>
+              <span class="eyebrow">Próximo Passo</span>
+              <h2 class="display-lg mt-4">Vamos mapear onde sua empresa está deixando receita na mesa.</h2>
+              <p class="lead mt-4">
+                Preencha seus dados ao lado para iniciar um atendimento direto e objetivo. Assim já chegamos à conversa entendendo o momento do seu negócio e qual formato faz mais sentido para o seu bolso e estrutura.
+              </p>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 16px; padding-top: 24px; border-top: 1px solid var(--border-dark);">
+              <div>
+                <span class="step-num">OU AGENDE DIRETO NA AGENDA</span>
+                <div class="mt-3">
+                  <a href="https://calendar.app.google/NRbT7Jq1g4trmvdr7" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+                    Escolher horário no Google Calendar →
+                  </a>
+                </div>
+              </div>
+              <p style="font-size: 0.82rem; color: var(--ink-muted-dark);">
+                Sede: Rua do Ouro, 4484 — Flodoaldo Pontes Pinto, Porto Velho (RO) • Seg–Sex 08h às 20h | Sáb 08h às 12h.
+              </p>
+            </div>
+          </div>
+
+          <form data-lead-form="CONECTCORP" novalidate>
+            <div class="form-grid form-grid-2">
+              <div class="field">
+                <label for="lead-nome">Seu nome *</label>
+                <input id="lead-nome" name="nome" type="text" placeholder="Ex.: Carlos Eduardo" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="lead-empresa">Nome da empresa</label>
+                <input id="lead-empresa" name="empresa" type="text" placeholder="Ex.: Clínica / Indústria / Escritório" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-grid form-grid-2 mt-4">
+              <div class="field">
+                <label for="lead-email">E-mail corporativo</label>
+                <input id="lead-email" name="email" type="email" placeholder="voce@suaempresa.com.br" autocomplete="email">
+              </div>
+              <div class="field">
+                <label for="lead-celular">Celular / WhatsApp *</label>
+                <input id="lead-celular" name="celular" type="tel" placeholder="(69) 99999-9999" required autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field mt-4">
+              <label for="lead-service">Formato de interesse</label>
+              <select id="lead-service" name="servico">
+                <option value="Consultoria Executiva">Consultoria Executiva (Diagnóstico + Plano de Ação)</option>
+                <option value="Implementação Guiada — Geração de Receitas" selected>Implementação Guiada — Geração de Receitas</option>
+                <option value="Execução Híbrida — Geração de Receitas">Execução Híbrida — Geração de Receitas</option>
+                <option value="Projeto Personalizado (Orçamento Pontual)">Projeto Personalizado (Institucional, Político, Eventos)</option>
+                <option value="Ainda quero definir o melhor formato">Ainda quero definir o melhor formato no diagnóstico</option>
+              </select>
+            </div>
+
+            <div class="field mt-4">
+              <label for="lead-desafio">Qual o principal gargalo do seu negócio hoje? (opcional)</label>
+              <textarea id="lead-desafio" name="desafio" rows="3" placeholder="Ex.: tenho equipe mas falta direção comercial, quero aumentar vendas sem inflar custos..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full mt-6">
+              Iniciar Diagnóstico no WhatsApp →
+            </button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p style="font-size: 0.74rem; color: var(--ink-muted-dark); margin-top: 8px;">
+              Seus dados são protegidos conforme a <a href="privacidade.html" style="text-decoration: underline;">Política de Privacidade (LGPD)</a>. Sem spam.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ ESTRATÉGICO -->
+    <section class="section section-light">
+      <div class="container-narrow">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Clareza Antes de Decidir</span>
+          <h2 class="display-lg mt-4">Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary>
+              Qual a diferença entre a CONECTCORP e uma agência de marketing comum?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Não vendemos pacotes de posts nem promessas genéricas de engajamento. Entramos na estrutura da empresa para enxergar processo comercial, posicionamento, canais de aquisição e frentes de faturamento — entregando estratégia aplicável com foco direto em receita.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como funciona na prática a proposta de "+ Receita e − Investimento"?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Antes de recomendar que você invista mais dinheiro em mídia ou estrutura, identificamos receita adormecida dentro da sua própria operação: oportunidades comerciais perdidas, oferta mal empacotada, base de clientes mal trabalhada e retrabalhos que consomem margem.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como sei qual dos 3 formatos é o ideal para minha empresa?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Se você já tem equipe pronta e só precisa de clareza e direção, a <strong>Consultoria Executiva</strong> resolve. Se quer autonomia mas precisa de validação passo a passo para o plano não ficar na gaveta, escolha a <strong>Implementação Guiada</strong>. Se precisa de velocidade e braço técnico atuando junto com seu time, a <strong>Execução Híbrida</strong> é o caminho.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Vocês atendem empresas fora de Rondônia?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Sim. Nossa sede está em Porto Velho (RO), mas atendemos empresas, instituições e projetos em todo o Brasil desde 2017, combinando acompanhamento executivo online e imersões presenciais quando o projeto exige.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Preciso apenas de um site profissional ou identidade visual. É por aqui?
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-body">
+              Para projetos focados em presença digital (Site Pro, Identidade Visual, E-mail Profissional, Combo +Autoridade ou Site Premium), criamos a divisão <a href="agencia.html" style="color: var(--ag-teal); font-weight: 600; text-decoration: underline;">CONECTCORP Agência</a> com ofertas claras e entrega ágil.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo-conectcorp-light.png" alt="CONECTCORP" width="168" height="42" style="height: 34px; width: auto;">
+          <p class="mt-4" style="max-width: 310px; line-height: 1.65;">
+            Desenvolvimento de negócios e Metodologia Geração de Receitas. Estratégia executiva para empresas que buscam crescimento real com mais receita e menos investimento.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Consultoria</h3>
+          <ul class="footer-links">
+            <li><a href="#metodo">Metodologia</a></li>
+            <li><a href="#formatos">Consultoria Executiva</a></li>
+            <li><a href="#formatos">Implementação Guiada</a></li>
+            <li><a href="#formatos">Execução Híbrida</a></li>
+            <li><a href="#personalizados">Projetos Personalizados</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Ecossistema</h3>
+          <ul class="footer-links">
+            <li><a href="agencia.html">CONECTCORP Agência</a></li>
+            <li><a href="softwares.html">Softwares & Sistemas</a></li>
+            <li><a href="blog/">Insights & Blog</a></li>
+            <li><a href="links.html">Hub de Links</a></li>
+            <li><a href="/llms.txt">Resumo para IA (llms.txt)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Sede & Contato</h3>
+          <ul class="footer-links">
+            <li>Rua do Ouro, 4484 — Flodoaldo Pontes Pinto<br>Porto Velho — RO, 76820-704</li>
+            <li><a href="mailto:contato@conectcorp.com.br">contato@conectcorp.com.br</a></li>
+            <li><a href="https://wa.me/5569984713784" target="_blank" rel="noopener noreferrer" data-track-label="Footer WhatsApp">+55 (69) 98471-3784</a></li>
+            <li><a href="https://calendar.app.google/NRbT7Jq1g4trmvdr7" target="_blank" rel="noopener noreferrer">Agendar no Google Calendar</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CONECTCORP — Desenvolvimento de Negócios. Todos os direitos reservados.</span>
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+          <a href="privacidade.html">Política de Privacidade & LGPD</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

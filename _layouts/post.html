@@ -4,100 +4,129 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ page.title }} | CONECTCORP</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#070B12">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:title" content="{{ page.title }} | CONECTCORP">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:image" content="https://conectcorp.com.br/assets/img/og-conectcorp.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/design-system.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1474288754554282');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1474288754554282&ev=PageView&noscript=1"
+  alt=""></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "{{ page.title | escape }}",
+    "description": "{{ page.description | default: site.description | escape }}",
+    "datePublished": "{{ page.date | date_to_xmlschema }}",
+    "author": {
+      "@type": "Person",
+      "name": "Aldo Melo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "CONECTCORP",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://conectcorp.com.br/assets/img/logo-conectcorp-dark.png"
+      }
+    },
+    "mainEntityOfPage": "{{ site.url }}{{ page.url }}"
+  }
+  </script>
+
   <style>
-    body {
-      background-color: #020408;
-      color: #E2E8F0;
-      font-family: 'Inter', sans-serif;
-      line-height: 1.75;
-      margin: 0;
-      padding: 0;
+    .article-prose h2 { font-size: 1.5rem; margin-top: 40px; margin-bottom: 14px; color: #FFFFFF; }
+    .article-prose h3 { font-size: 1.2rem; margin-top: 28px; margin-bottom: 10px; color: #FFFFFF; }
+    .article-prose p { margin-bottom: 18px; color: var(--ink-soft-dark); font-size: 1rem; line-height: 1.8; }
+    .article-prose ul, .article-prose ol { margin-bottom: 22px; padding-left: 22px; color: var(--ink-soft-dark); }
+    .article-prose li { margin-bottom: 10px; line-height: 1.7; }
+    .article-prose strong { color: #FFFFFF; }
+    .article-prose blockquote {
+      border-left: 2px solid var(--accent-gr);
+      padding: 14px 20px;
+      margin: 28px 0;
+      background: var(--bg-surface);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 24px;
-    }
-    .nav-top {
-      margin-bottom: 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #1E293B;
-      padding-bottom: 16px;
-    }
-    .nav-top a {
-      color: #10B981;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.95rem;
-    }
-    .nav-top a:hover { text-decoration: underline; }
-    h1, h2, h3 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      color: #FFFFFF;
-      line-height: 1.25;
-    }
-    h1 { font-size: 2.2rem; margin-bottom: 12px; }
-    .meta {
-      color: #94A3B8;
-      font-size: 0.9rem;
-      margin-bottom: 32px;
-      display: block;
-    }
-    .content h2 { margin-top: 36px; color: #10B981; }
-    .content p { margin-bottom: 20px; color: #CBD5E1; }
-    .content ul, .content ol { margin-bottom: 20px; padding-left: 24px; color: #CBD5E1; }
-    .content li { margin-bottom: 8px; }
-    .content blockquote {
-      border-left: 3px solid #059669;
-      margin: 24px 0;
-      padding: 8px 20px;
-      background: #0B1120;
-      color: #F8FAFC;
-    }
-    .cta-box {
-      margin-top: 56px;
-      padding: 28px;
-      background: #0B1120;
-      border: 1px solid #059669;
-      border-radius: 12px;
-      text-align: center;
-    }
-    .cta-btn {
-      display: inline-block;
-      margin-top: 12px;
-      background: #059669;
-      color: #FFFFFF;
-      padding: 12px 24px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    .cta-btn:hover { background: #10B981; }
   </style>
 </head>
-<body>
-  <div class="container">
-    <nav class="nav-top">
-      <a href="/blog/">← Todos os artigos</a>
-      <a href="/">CONECTCORP</a>
-    </nav>
-    <article>
-      <h1>{{ page.title }}</h1>
-      <span class="meta">Publicado em {{ page.date | date: "%d/%m/%Y" }}</span>
-      <div class="content">
+<body data-brand-unit="CONECTCORP Blog">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="CONECTCORP">
+        <img src="/assets/img/logo-conectcorp-light.png" alt="CONECTCORP" width="180" height="45">
+      </a>
+      <nav class="nav-desktop">
+        <a href="/blog/" class="nav-link">← Todos os artigos</a>
+        <a href="/#formatos" class="nav-link">Metodologia</a>
+        <a href="/agencia.html" class="nav-arm-pill"><span class="nav-arm-dot"></span>Agência Digital</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contato" class="btn btn-primary btn-sm hide-mobile">Solicitar Diagnóstico</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 136px; padding-bottom: 96px;">
+    <article class="container-narrow">
+      <span class="eyebrow">Artigo • {{ page.date | date: "%d/%m/%Y" }}</span>
+      <h1 class="display-lg mt-4">{{ page.title }}</h1>
+      <div class="article-prose mt-8">
         {{ content }}
       </div>
+
+      <div class="arch-card mt-10" style="border-color: var(--accent-gr-line);">
+        <span class="step-num">PRÓXIMO PASSO</span>
+        <h3 class="display-md mt-3 text-white">Quer aplicar a Metodologia Geração de Receitas na sua empresa?</h3>
+        <p class="mt-3" style="color: var(--ink-soft-dark); font-size: 0.94rem;">
+          Conheça nossos 3 formatos de consultoria estratégica — mais receita, menos investimento.
+        </p>
+        <div class="mt-6">
+          <a href="/#contato" class="btn btn-primary">Solicitar Diagnóstico Estratégico →</a>
+        </div>
+      </div>
     </article>
-    <div class="cta-box">
-      <h3 style="margin-top:0;">Quer estruturar o comercial e o marketing da sua empresa?</h3>
-      <p style="margin-bottom:16px; color:#94A3B8;">Conheça as soluções da CONECTCORP para acelerar vendas com previsibilidade.</p>
-      <a href="/" class="cta-btn">Conhecer a CONECTCORP</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>© 2026 CONECTCORP — Desenvolvimento de Negócios.</span>
+        <a href="/">Voltar para a página inicial</a>
+      </div>
     </div>
-  </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

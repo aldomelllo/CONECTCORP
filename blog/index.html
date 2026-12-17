@@ -6,97 +6,99 @@ layout: null
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog | CONECTCORP</title>
+  <title>Insights & Estratégia | Blog CONECTCORP</title>
+  <meta name="description" content="Artigos executivos sobre desenvolvimento de negócios, Metodologia Geração de Receitas, processos comerciais, posicionamento e tecnologia.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://conectcorp.com.br/blog/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#070B12">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-  <style>
-    body {
-      background-color: #020408;
-      color: #E2E8F0;
-      font-family: 'Inter', sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    .container {
-      max-width: 840px;
-      margin: 0 auto;
-      padding: 48px 24px;
-    }
-    .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #1E293B;
-      padding-bottom: 20px;
-      margin-bottom: 48px;
-    }
-    .header a {
-      color: #10B981;
-      text-decoration: none;
-      font-weight: 500;
-    }
-    h1 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 2.4rem;
-      color: #FFFFFF;
-      margin: 0 0 8px 0;
-    }
-    .subtitle {
-      color: #94A3B8;
-      margin-bottom: 40px;
-    }
-    .post-card {
-      background: #0B1120;
-      border: 1px solid #1E293B;
-      border-radius: 12px;
-      padding: 28px;
-      margin-bottom: 24px;
-      transition: border-color 0.2s;
-    }
-    .post-card:hover {
-      border-color: #059669;
-    }
-    .post-date {
-      color: #10B981;
-      font-size: 0.85rem;
-      font-weight: 500;
-    }
-    .post-card h2 {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      margin: 8px 0 12px 0;
-      font-size: 1.4rem;
-    }
-    .post-card h2 a {
-      color: #FFFFFF;
-      text-decoration: none;
-    }
-    .post-card h2 a:hover {
-      color: #10B981;
-    }
-    .post-desc {
-      color: #94A3B8;
-      margin: 0;
-      line-height: 1.6;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/design-system.css">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1474288754554282');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1474288754554282&ev=PageView&noscript=1"
+  alt=""></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
-<body>
-  <div class="container">
-    <div class="header">
-      <strong style="font-family:'Plus Jakarta Sans',sans-serif; color:#FFF; font-size:1.1rem;">CONECTCORP</strong>
-      <a href="/">← Voltar para o site principal</a>
+<body data-brand-unit="CONECTCORP Blog">
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="CONECTCORP">
+        <img src="/assets/img/logo-conectcorp-light.png" alt="CONECTCORP" width="180" height="45">
+      </a>
+      <nav class="nav-desktop">
+        <a href="/#metodo" class="nav-link">Metodologia</a>
+        <a href="/#formatos" class="nav-link">Formatos</a>
+        <a href="/softwares.html" class="nav-link">Softwares</a>
+        <a href="/blog/" class="nav-link is-active">Insights</a>
+        <a href="/agencia.html" class="nav-arm-pill"><span class="nav-arm-dot"></span>Agência Digital</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/#contato" class="btn btn-light btn-sm hide-mobile">Solicitar Diagnóstico</a>
+      </div>
     </div>
+  </header>
 
-    <h1>Insights & Estratégia</h1>
-    <p class="subtitle">Artigos práticos sobre gestão, processos comerciais, marketing e tecnologia.</p>
+  <main>
+    <section class="hero section-dark" style="padding-bottom: 64px;">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow">CONECTCORP Insights</span>
+        <h1 class="display-xl mt-4">Estratégia, receita e gestão sem achismo.</h1>
+        <p class="lead mt-4" style="max-width: 600px;">
+          Análises práticas sobre desenvolvimento de negócios, posicionamento, processos comerciais e tecnologia aplicada.
+        </p>
+      </div>
+    </section>
 
-    {% for post in site.posts %}
-      <article class="post-card">
-        <span class="post-date">{{ post.date | date: "%d/%m/%Y" }}</span>
-        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-        <p class="post-desc">{{ post.description }}</p>
-      </article>
-    {% endfor %}
-  </div>
+    <section class="section section-surface" style="padding-top: 64px;">
+      <div class="container-narrow">
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          {% for post in site.posts %}
+          <article class="arch-card">
+            <span class="step-num">{{ post.date | date: "%d/%m/%Y" }}</span>
+            <h2 class="display-md mt-3"><a href="{{ post.url }}" class="text-white">{{ post.title }}</a></h2>
+            <p class="mt-3" style="color: var(--ink-soft-dark); font-size: 0.94rem;">{{ post.description }}</p>
+            <div class="mt-6">
+              <a href="{{ post.url }}" style="font-size: 0.86rem; font-weight: 600; color: #34D399;">Ler artigo completo →</a>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>© 2026 CONECTCORP — Desenvolvimento de Negócios.</span>
+        <div style="display: flex; gap: 20px;">
+          <a href="/">Início</a>
+          <a href="/agencia.html">Agência</a>
+          <a href="/privacidade.html">Privacidade & LGPD</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

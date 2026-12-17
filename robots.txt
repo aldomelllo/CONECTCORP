@@ -1,0 +1,32 @@
+# CONECTCORP — Robots & AI Crawlers Policy
+User-agent: *
+Allow: /
+Disallow: /criacao-de-sites.html
+Disallow: /solucoes.html
+
+# Search & AI Answer Engines (GEO / LLMs)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://conectcorp.com.br/sitemap.xml

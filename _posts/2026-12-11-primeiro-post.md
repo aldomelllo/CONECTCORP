@@ -1,31 +1,25 @@
 ---
 layout: post
-title: "CONECTCORP: empresa de desenvolvimento de negócios e geração de receitas"
+title: "CONECTCORP: desenvolvimento de negócios e Metodologia Geração de Receitas"
 date: 2026-12-11
-description: "Conheça a CONECTCORP, empresa de desenvolvimento de negócios com sede em Porto Velho (RO) e atuação nacional."
+description: "Conheça a CONECTCORP, consultoria de desenvolvimento de negócios liderada por Aldo Melo em Porto Velho (RO) com atuação nacional desde 2017."
 ---
 
-# CONECTCORP: Desenvolvimento de Negócios e Geração de Receitas
+A **CONECTCORP** é uma consultoria de desenvolvimento de negócios com sede em **Porto Velho, Rondônia**, e atuação em todo o Brasil. Desde **2017**, trabalha na estruturação, expansão e fortalecimento de empresas e instituições, conectando estratégia, processos comerciais e geração de caixa.
 
-A **CONECTCORP** é uma empresa de desenvolvimento de negócios com sede em **Porto Velho, Rondônia**, e atuação em todo o Brasil. Desde 2019, trabalha na estruturação, expansão e fortalecimento de empresas, conectando estratégia, conhecimento e oportunidades comerciais.
+## Metodologia Geração de Receitas
 
-Sua atuação contempla diferentes frentes do desenvolvimento empresarial, oferecendo soluções para empresas que buscam melhorar seus resultados, ampliar mercados e identificar novas oportunidades de negócios.
+Nossa metodologia proprietária parte de um princípio direto: **+ Receita e − Investimento**. Antes de exigir novos aportes de verba, realizamos uma leitura profunda da empresa para corrigir gargalos ocultos e destravar novas frentes de faturamento.
 
-## Áreas de atuação
+A consultoria pode ser aplicada em **3 formatos de execução**, conforme a maturidade da equipe e o momento do negócio:
 
-Entre os principais serviços e soluções oferecidos pela CONECTCORP estão:
+- **Consultoria Executiva:** imersão no negócio para identificar gargalos ocultos e oportunidades imediatas, com entrega de um plano de ação prático para sua equipe executar com segurança.
+- **Implementação Guiada — Geração de Receitas:** acompanhamento próximo da rotina operacional enquanto sua equipe coloca as estratégias em prática, validando cada etapa sem retrabalho.
+- **Execução Híbrida — Geração de Receitas:** matriz clara de responsabilidades onde sua equipe cuida das rotinas internas e a CONECTCORP assume a linha de frente das entregas estratégicas e técnicas.
 
-- **Desenvolvimento de empresas:** estratégias para estruturação, crescimento e melhoria dos resultados empresariais.
-- **Intermediação comercial:** conexão entre empresas, fornecedores, compradores e oportunidades de negócios.
-- **Internacionalização de empresas:** apoio a negócios interessados em acessar mercados internacionais.
-- **Consultorias empresariais:** diagnóstico, planejamento e orientação estratégica para empresas.
-- **Mentorias:** desenvolvimento de competências e orientação prática para empreendedores e gestores.
-- **Produtos digitais:** soluções de conhecimento, capacitação e desenvolvimento empresarial.
+## Projetos Personalizados e Divisões Especializadas
 
-## Geração de receitas e crescimento empresarial
+Além da consultoria, a CONECTCORP executa **projetos personalizados de orçamento pontual** (como comunicação institucional, marketing político e gestão da comunicação para eventos) e opera duas divisões especializadas:
 
-A CONECTCORP trabalha com foco na identificação e aproveitamento de oportunidades capazes de ampliar a geração de receitas das empresas.
-
-Sua abordagem conecta gestão, estratégia comercial e desenvolvimento de negócios, buscando soluções práticas para desafios relacionados a vendas, posicionamento, expansão e desempenho empresarial.
-
-Com atuação nacional e sede em Porto Velho (RO), a CONECTCORP busca contribuir para o desenvolvimento de empresas e a transformação de oportunidades em resultados.
+- **CONECTCORP Agência:** Site Pro, Identidade Visual, E-mail Profissional, Combo +Autoridade e Site Premium.
+- **CONECTCORP Softwares:** plataformas proprietárias em operação (**SYS.HUB**, **Atlas Gov** e **Atlas Business**) e desenvolvimento de sistemas sob medida.
